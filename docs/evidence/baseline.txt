@@ -1,0 +1,50 @@
+landing 1440 0 [] Coordinate appliance repair visits
+landing 390 0 [] Coordinate appliance repair visits
+login 1440 0 [] Sign in
+login 390 0 [] Sign in
+register 1440 0 [] Create customer account
+register 390 0 [] Create customer account
+app 1440 0 [] Customer home
+app 390 0 [] Customer home
+app-assistant 1440 0 [] Repair assistant
+app-assistant 390 0 [] Repair assistant
+app-appointments 1440 0 [] My bookings
+app-appointments 390 0 [] My bookings
+app-profile 1440 0 [] Contact preferences
+app-profile 390 0 [] Contact preferences
+app-waitlist 1440 0 [] My waitlist offers
+app-waitlist 390 0 [] My waitlist offers
+app-notifications 1440 0 [] Alerts
+app-notifications 390 0 [] Alerts
+tracking 1440 0 [] Appointment details
+tracking 390 0 [] Appointment details
+tech 1440 0 [] Assigned jobs
+tech 390 0 [] Assigned jobs
+tech-schedule 1440 0 [] My schedule
+tech-schedule 390 0 [] My schedule
+tech-profile 1440 0 [] Technician profile
+tech-profile 390 0 [] Technician profile
+admin 1440 0 [] Operations overview
+admin 390 0 [] Operations overview
+admin-appointments 1440 0 [] Technician schedule
+admin-appointments 390 0 [] Technician schedule
+admin-calls 1440 0 [] Calls and agent workflow
+admin-calls 390 0 [] Calls and agent workflow
+admin-handoffs 1440 0 [] Human handoffs
+admin-handoffs 390 0 [] Human handoffs
+admin-knowledge 1440 0 [] Service knowledge base
+admin-knowledge 390 0 [] Service knowledge base
+admin-technicians 1440 0 [] Technicians
+admin-technicians 390 0 [] Technicians
+admin-system 1440 0 [] System status
+admin-system 390 0 [] System status
+admin-notifications 1440 0 [] Notification outbox
+admin-notifications 390 0 [] Notification outbox
+admin-settings 1440 0 [] Runtime settings
+admin-settings 390 0 [] Runtime settings
+admin-analytics 1440 0 [] Operations analytics
+admin-analytics 390 0 [] Operations analytics
+admin-scenarios 1440 0 [] Test scenario lab
+admin-scenarios 390 0 [] Test scenario lab
+admin-waitlist 1440 0 [] Waiting list
+admin-waitlist 390 0 [] Waiting list

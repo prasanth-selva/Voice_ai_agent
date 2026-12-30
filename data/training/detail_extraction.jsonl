@@ -1,0 +1,10 @@
+{"input":"My washing machine is leaking. I live near the railway station. I will be home on 2030-01-15 at 10 AM.","output":{"intent":"confirm","appliance":"washing_machine","problem":"Leaking","landmark":"Railway station","preferred_date":"2030-01-15","preferred_slot":"10:00-11:00","availability":"available","language":"en"}}
+{"input":"मेरा फ्रिज ठंडा नहीं कर रहा है। घर बस स्टैंड के पास है।","output":{"intent":"report_issue","appliance":"refrigerator","problem":"फ्रिज ठंडा नहीं कर रहा है","landmark":"बस स्टैंड","language":"hi","needs_clarification":true}}
+{"input":"AC se पानी leak ho raha hai, park ke paas. 2030-02-10 ko 11 AM available hoon.","output":{"intent":"report_issue","appliance":"air_conditioner","problem":"Indoor water leak","landmark":"Park","preferred_date":"2030-02-10","preferred_slot":"11:00-12:00","availability":"available","language":"mixed"}}
+{"input":"My television has no picture.","output":{"intent":"report_issue","appliance":"television","problem":"No picture","language":"en","needs_clarification":true}}
+{"input":"Could you move the appointment to sometime after lunch, maybe?","output":{"intent":"reschedule","time_expression":"sometime after lunch","ambiguous_time":true,"needs_clarification":true,"language":"en"}}
+{"input":"माइक्रोवेव से जलने की गंध आ रही है।","output":{"intent":"report_issue","appliance":"microwave","problem":"जलने की गंध","urgency":"urgent","hazard":"burning_smell","requires_human":true,"language":"hi"}}
+{"input":"Please cancel the appointment. I will not be home.","output":{"intent":"cancel","availability":"not_available","language":"en"}}
+{"input":"Reschedule kar do, 2030-03-15 ko 4 PM available hoon.","output":{"intent":"reschedule","preferred_date":"2030-03-15","preferred_slot":"16:00-17:00","availability":"available","language":"mixed"}}
+{"input":"मुझे फिर से कॉल मत करना।","output":{"intent":"opt_out","do_not_call":true,"language":"hi"}}
+{"input":"Can you tell me the exact cost to fix my water purifier?","output":{"intent":"faq","appliance":"water_purifier","pricing_question":true,"requires_human":true,"language":"en"}}

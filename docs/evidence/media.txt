@@ -1,0 +1,20 @@
+[STREAM]
+codec_name=vp9
+width=1440
+height=900
+[/STREAM]
+[FORMAT]
+duration=180.200000
+[/FORMAT]
+Pages:           1
+10 data/training/detail_extraction.jsonl
+274
+[STREAM]
+codec_name=h264
+width=1440
+height=900
+[/STREAM]
+[FORMAT]
+duration=180.000000
+[/FORMAT]
+MP4 decoded successfully

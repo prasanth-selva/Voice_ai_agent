@@ -1,0 +1,13 @@
+npm notice run repairflow-frontend@0.1.0 npx
+npm notice run 'playwright' test
+
+Running 3 tests using 1 worker
+
+(node:1348157) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+{ reference: 'RF-05B1E5DF', day: '2027-01-06', name: 'Anjali Sharma' }
+  ✓  1 browser-tests/journey.spec.ts:19:1 › washing machine booking, confirmation, dispatch, tracking and feedback (18.0s)
+  ✓  2 browser-tests/workflows.spec.ts:4:1 › operator opens the schedule, simulates invalid input and inspects saved runs (2.6s)
+  ✓  3 browser-tests/workflows.spec.ts:34:1 › mobile landing page fits its viewport and has no axe violations (714ms)
+
+  3 passed (22.2s)

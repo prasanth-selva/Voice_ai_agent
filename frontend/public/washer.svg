@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 450" fill="none" stroke="#174dbf" stroke-width="2" stroke-linejoin="round">
+<defs>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".9" fill="#86a7ed" stroke="none"/></pattern>
+<pattern id="mesh" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.4" fill="#3265d8" stroke="none"/></pattern>
+</defs>
+<rect width="550" height="450" stroke="none" rx="18" fill="#f0f5ff" stroke="none"/><rect width="550" height="450" stroke="none" fill="url(#dots)"/>
+<path d="M181 368l130 46 199-79-149-36z" fill="#c7d9ff" stroke="none"/>
+<path d="M201 82l133-48 167 54-134 53Z" fill="#fff"/>
+<path d="M367 141l134-53v238l-134 55Z" fill="#b9d2ff"/>
+<path d="M201 82l166 59v240l-166-60Z" fill="#fff"/>
+<path d="M201 131l166 58m0 162l-166-60m184-147 99-39v208l-99 43Z"/>
+<path d="M405 176l60-24m-60 35 60-24m-60 35 60-24m-60 35 60-24m-60 35 60-24m-60 35 60-24" stroke-width="4" stroke-linecap="round"/>
+<g transform="matrix(1 .36 0 1 284 232)">
+<rect x="-72" y="-138" width="56" height="23" rx="3" fill="#deeaff"/><circle cx="7" cy="-126" r="12" fill="#c5d9ff"/><rect x="30" y="-138" width="42" height="24" rx="3" fill="#225de1"/><path d="M36-127h14m5 0h10" stroke="white"/>
+<circle r="71" fill="#1649aa"/><circle r="57" fill="#88afff"/><circle r="51" fill="url(#mesh)"/>
+</g>
+<path d="M84 199l195-47M84 356l195-51" stroke-dasharray="6 5" stroke-width="1.4"/>
+<g transform="matrix(1 .36 0 1 189 255)"><circle r="69" fill="#acc9ff"/><circle cx="-14" cy="9" r="69" fill="#fff"/><circle cx="-14" cy="9" r="58" fill="#d9e8ff"/><circle cx="-14" cy="9" r="53" fill="url(#mesh)"/></g>
+<g transform="matrix(1 .36 0 1 91 282)"><circle r="76" fill="#7fa5fa"/><circle cx="-9" cy="7" r="76" fill="#225ee5"/><circle cx="-9" cy="7" r="62" fill="#e2edff"/><circle cx="-9" cy="7" r="53" fill="#87b1ff"/><path d="M-50 5a43 43 0 0 1 39-40m12 0 7 2" stroke="white" stroke-width="6" stroke-linecap="round"/></g>
+<path d="M35 167h55l27 36M405 405h67v-51" stroke-width="1.5"/><circle cx="35" cy="167" r="4" fill="#245ae0"/><circle cx="405" cy="405" r="4" fill="#245ae0"/>
+</svg>

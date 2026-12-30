@@ -1,0 +1,750 @@
+{
+  "visit": {
+    "id": "aad36d3d-fb63-43ae-881a-bebdd8117fcf",
+    "reference": "RF-05B1E5DF",
+    "status": "completed",
+    "job_status": "completed",
+    "appliance_category": "washing_machine",
+    "problem_description": "My washing machine is leaking water",
+    "display_name": "Anjali Sharma",
+    "rating": 5,
+    "call_id": "8881a5b9-0519-4303-8db8-11994840d1be",
+    "conversation_id": "call-e2eb3443daed49a68daf",
+    "outcome": "confirmed"
+  },
+  "history": [
+    {
+      "from_status": "pending_confirmation",
+      "to_status": "confirmed",
+      "created_at": "2026-12-29 09:49:00.905656+00:00"
+    },
+    {
+      "from_status": "assigned",
+      "to_status": "acknowledged",
+      "created_at": "2026-12-29 09:49:02.399699+00:00"
+    },
+    {
+      "from_status": "acknowledged",
+      "to_status": "on_the_way",
+      "created_at": "2026-12-29 09:49:02.656868+00:00"
+    },
+    {
+      "from_status": "on_the_way",
+      "to_status": "arrived",
+      "created_at": "2026-12-29 09:49:05.140611+00:00"
+    },
+    {
+      "from_status": "arrived",
+      "to_status": "in_progress",
+      "created_at": "2026-12-29 09:49:07.057729+00:00"
+    },
+    {
+      "from_status": "in_progress",
+      "to_status": "completed",
+      "created_at": "2026-12-29 09:49:09.024152+00:00"
+    }
+  ],
+  "audit": [
+    {
+      "action": "repair_request_created",
+      "actor_role": "customer"
+    },
+    {
+      "action": "job_status_updated",
+      "actor_role": "technician"
+    },
+    {
+      "action": "job_status_updated",
+      "actor_role": "technician"
+    },
+    {
+      "action": "job_status_updated",
+      "actor_role": "technician"
+    },
+    {
+      "action": "job_status_updated",
+      "actor_role": "technician"
+    },
+    {
+      "action": "job_status_updated",
+      "actor_role": "technician"
+    }
+  ],
+  "outbox": [
+    {
+      "event_type": "CONFIRMATION_CALL_REQUESTED",
+      "status": "delivered",
+      "attempts": 1,
+      "delivery": {
+        "delivery": {
+          "skipped": "inactive"
+        },
+        "recipients": 0,
+        "notifications_created": 0
+      },
+      "in_app": false
+    },
+    {
+      "event_type": "TECHNICIAN_ASSIGNED",
+      "status": "delivered",
+      "attempts": 1,
+      "delivery": {
+        "delivery": {
+          "telegram": "not_linked"
+        },
+        "recipients": 1,
+        "notifications_created": 1
+      },
+      "in_app": true
+    },
+    {
+      "event_type": "APPOINTMENT_CONFIRMED",
+      "status": "delivered",
+      "attempts": 1,
+      "delivery": {
+        "delivery": {},
+        "recipients": 1,
+        "notifications_created": 1
+      },
+      "in_app": true
+    },
+    {
+      "event_type": "REPAIR_STATUS_UPDATED",
+      "status": "delivered",
+      "attempts": 1,
+      "delivery": {
+        "delivery": {},
+        "recipients": 1,
+        "notifications_created": 1
+      },
+      "in_app": true
+    },
+    {
+      "event_type": "REPAIR_STATUS_UPDATED",
+      "status": "delivered",
+      "attempts": 1,
+      "delivery": {
+        "delivery": {},
+        "recipients": 1,
+        "notifications_created": 1
+      },
+      "in_app": true
+    },
+    {
+      "event_type": "REPAIR_STATUS_UPDATED",
+      "status": "delivered",
+      "attempts": 1,
+      "delivery": {
+        "delivery": {},
+        "recipients": 1,
+        "notifications_created": 1
+      },
+      "in_app": true
+    },
+    {
+      "event_type": "REPAIR_STATUS_UPDATED",
+      "status": "delivered",
+      "attempts": 1,
+      "delivery": {
+        "delivery": {},
+        "recipients": 1,
+        "notifications_created": 1
+      },
+      "in_app": true
+    },
+    {
+      "event_type": "REPAIR_STATUS_UPDATED",
+      "status": "delivered",
+      "attempts": 1,
+      "delivery": {
+        "delivery": {},
+        "recipients": 1,
+        "notifications_created": 1
+      },
+      "in_app": true
+    }
+  ],
+  "schedule": [
+    {
+      "display_name": "Anjali Sharma",
+      "visits": [
+        "RF-1018",
+        "RF-1019",
+        "RF-1020"
+      ]
+    },
+    {
+      "display_name": "Ravi Kumar",
+      "visits": [
+        "RF-1011",
+        "RF-1012",
+        "RF-1013",
+        "RF-1014"
+      ]
+    },
+    {
+      "display_name": "Suresh Patel",
+      "visits": [
+        "RF-1015",
+        "RF-1016",
+        "RF-1017"
+      ]
+    }
+  ],
+  "active_overlaps": 0,
+  "conversations": [
+    {
+      "conversation_id": "chat-811bf50cc7a4417d",
+      "channel": "chat",
+      "status": "submitted",
+      "extracted": {
+        "intent": "confirm",
+        "language": "en",
+        "appliance": null,
+        "brand": null,
+        "problem": null,
+        "address": null,
+        "landmark": null,
+        "preferred_date": null,
+        "preferred_slot": null,
+        "time_expression": null,
+        "availability": "unknown",
+        "contradiction": false,
+        "ambiguous_time": false,
+        "urgency": "normal",
+        "hazard": null,
+        "pricing_question": false,
+        "do_not_call": false,
+        "needs_clarification": false,
+        "requires_human": false,
+        "clarification_question": null,
+        "notes": "review_confirmed"
+      },
+      "messages": [
+        {
+          "content": "My washing machine is leaking water"
+        },
+        {
+          "content": "What is the service address? (house or flat number, street, area)"
+        },
+        {
+          "content": "24 Park Street, Indiranagar, Bengaluru"
+        },
+        {
+          "content": "Which date works for you? Tomorrow or another day (YYYY-MM-DD) is fine."
+        },
+        {
+          "content": "near Metro station"
+        },
+        {
+          "content": "Which date works for you? Tomorrow or another day (YYYY-MM-DD) is fine."
+        },
+        {
+          "content": "2027-01-06"
+        },
+        {
+          "content": "Which time slot works for you? Available slots are 09:00-10:00 to 17:00-18:00."
+        },
+        {
+          "content": "09:00-10:00"
+        },
+        {
+          "content": "Please review your request:\nAppliance: Washing machine\nProblem: My washing machine is leaking water\nAddress: 24 Park Street, Indiranagar, Bengaluru\nLandmark: Metro station\nPreferred date: 2027-01-06\nPreferred slot: 09:00-10:00\nReply YES to submit, or tell me what to change."
+        },
+        {
+          "content": "yes"
+        },
+        {
+          "content": "Your repair request is submitted. Booking reference: RF-05B1E5DF. The visit for 2027-01-06 at 09:00-10:00 is pending confirmation. A confirmation call is ready in the app: open Bookings and answer the call to confirm, cancel or reschedule."
+        }
+      ]
+    },
+    {
+      "conversation_id": "call-e2eb3443daed49a68daf",
+      "channel": "call",
+      "extracted": {
+        "intent": "confirm",
+        "language": "en",
+        "appliance": null,
+        "brand": null,
+        "problem": null,
+        "address": null,
+        "landmark": null,
+        "preferred_date": null,
+        "preferred_slot": null,
+        "time_expression": null,
+        "availability": "available",
+        "contradiction": false,
+        "ambiguous_time": false,
+        "urgency": "normal",
+        "hazard": null,
+        "pricing_question": false,
+        "do_not_call": false,
+        "needs_clarification": false,
+        "requires_human": false,
+        "clarification_question": null,
+        "notes": null
+      },
+      "messages": [
+        {
+          "content": "Hello, this is RepairFlow AI calling about your Washing machine repair visit scheduled for 2027-01-06 at 09:00-10:00 (RF-05B1E5DF). Press 1 to confirm, press 2 to cancel, or press 3 to reschedule."
+        },
+        {
+          "content": "1"
+        },
+        {
+          "content": "Just to verify: will you be home during the 2027-01-06 09:00-10:00 visit? Reply YES or press 1 again to confirm. Or tell me if you want to reschedule or cancel."
+        },
+        {
+          "content": "Yes, I will be home"
+        },
+        {
+          "content": "Your Washing machine visit (RF-05B1E5DF) is confirmed for 2027-01-06 at 09:00-10:00. Technician Anjali Sharma is assigned and will receive the job details now."
+        }
+      ],
+      "status": "confirmed"
+    }
+  ],
+  "runs": [
+    {
+      "run_id": "ccc81ddf12df499ab50f71f6990d4af8",
+      "ai_mode": "deterministic",
+      "nodes": [
+        {
+          "node": "load_session"
+        },
+        {
+          "node": "extract_details"
+        },
+        {
+          "node": "validate_collected"
+        },
+        {
+          "node": "final_response"
+        }
+      ],
+      "extracted": {
+        "intent": "report_issue",
+        "language": "en",
+        "appliance": "washing_machine",
+        "brand": null,
+        "problem": "My washing machine is leaking water",
+        "address": null,
+        "landmark": null,
+        "preferred_date": null,
+        "preferred_slot": null,
+        "time_expression": null,
+        "availability": "unknown",
+        "contradiction": false,
+        "ambiguous_time": false,
+        "urgency": "normal",
+        "hazard": null,
+        "pricing_question": false,
+        "do_not_call": false,
+        "needs_clarification": false,
+        "requires_human": false,
+        "clarification_question": null,
+        "notes": null
+      },
+      "decision_reason": null,
+      "execution_status": "collecting",
+      "duration_ms": 18.0
+    },
+    {
+      "run_id": "67b68718dd33426ea9cdb8d3f87e7b6a",
+      "ai_mode": "deterministic",
+      "nodes": [
+        {
+          "node": "load_session"
+        },
+        {
+          "node": "extract_details"
+        },
+        {
+          "node": "validate_collected"
+        },
+        {
+          "node": "final_response"
+        }
+      ],
+      "extracted": {
+        "intent": "report_issue",
+        "language": "en",
+        "appliance": null,
+        "brand": null,
+        "problem": null,
+        "address": "24 Park Street, Indiranagar, Bengaluru",
+        "landmark": null,
+        "preferred_date": null,
+        "preferred_slot": null,
+        "time_expression": null,
+        "availability": "unknown",
+        "contradiction": false,
+        "ambiguous_time": false,
+        "urgency": "normal",
+        "hazard": null,
+        "pricing_question": false,
+        "do_not_call": false,
+        "needs_clarification": false,
+        "requires_human": false,
+        "clarification_question": null,
+        "notes": null
+      },
+      "decision_reason": null,
+      "execution_status": "collecting",
+      "duration_ms": 8.6
+    },
+    {
+      "run_id": "396f9fb071ec41d9b2a622753d678746",
+      "ai_mode": "deterministic",
+      "nodes": [
+        {
+          "node": "load_session"
+        },
+        {
+          "node": "extract_details"
+        },
+        {
+          "node": "validate_collected"
+        },
+        {
+          "node": "final_response"
+        }
+      ],
+      "extracted": {
+        "intent": "report_issue",
+        "language": "en",
+        "appliance": null,
+        "brand": null,
+        "problem": null,
+        "address": null,
+        "landmark": "Metro station",
+        "preferred_date": null,
+        "preferred_slot": null,
+        "time_expression": null,
+        "availability": "unknown",
+        "contradiction": false,
+        "ambiguous_time": false,
+        "urgency": "normal",
+        "hazard": null,
+        "pricing_question": false,
+        "do_not_call": false,
+        "needs_clarification": false,
+        "requires_human": false,
+        "clarification_question": null,
+        "notes": null
+      },
+      "decision_reason": null,
+      "execution_status": "collecting",
+      "duration_ms": 8.8
+    },
+    {
+      "run_id": "cc4aed07331a4deb8a73af44b9cbaa9d",
+      "ai_mode": "deterministic",
+      "nodes": [
+        {
+          "node": "load_session"
+        },
+        {
+          "node": "extract_details"
+        },
+        {
+          "node": "validate_collected"
+        },
+        {
+          "node": "final_response"
+        }
+      ],
+      "extracted": {
+        "intent": "report_issue",
+        "language": "en",
+        "appliance": null,
+        "brand": null,
+        "problem": null,
+        "address": null,
+        "landmark": null,
+        "preferred_date": "2027-01-06",
+        "preferred_slot": null,
+        "time_expression": null,
+        "availability": "unknown",
+        "contradiction": false,
+        "ambiguous_time": false,
+        "urgency": "normal",
+        "hazard": null,
+        "pricing_question": false,
+        "do_not_call": false,
+        "needs_clarification": false,
+        "requires_human": false,
+        "clarification_question": null,
+        "notes": null
+      },
+      "decision_reason": null,
+      "execution_status": "collecting",
+      "duration_ms": 10.2
+    },
+    {
+      "run_id": "cb36a3fb9ea1400da875779961eab961",
+      "ai_mode": "deterministic",
+      "nodes": [
+        {
+          "node": "load_session"
+        },
+        {
+          "node": "extract_details"
+        },
+        {
+          "node": "validate_collected"
+        },
+        {
+          "node": "final_response"
+        }
+      ],
+      "extracted": {
+        "intent": "report_issue",
+        "language": "en",
+        "appliance": null,
+        "brand": null,
+        "problem": null,
+        "address": null,
+        "landmark": null,
+        "preferred_date": null,
+        "preferred_slot": "09:00-10:00",
+        "time_expression": null,
+        "availability": "unknown",
+        "contradiction": false,
+        "ambiguous_time": false,
+        "urgency": "normal",
+        "hazard": null,
+        "pricing_question": false,
+        "do_not_call": false,
+        "needs_clarification": false,
+        "requires_human": false,
+        "clarification_question": null,
+        "notes": null
+      },
+      "decision_reason": null,
+      "execution_status": "awaiting_review",
+      "duration_ms": 16.9
+    },
+    {
+      "run_id": "25fa9fa3da604f238de49c9dd9b86f3d",
+      "ai_mode": "deterministic",
+      "nodes": [
+        {
+          "node": "load_session"
+        },
+        {
+          "node": "extract_details"
+        },
+        {
+          "node": "validate_collected"
+        },
+        {
+          "node": "create_booking"
+        },
+        {
+          "node": "final_response"
+        }
+      ],
+      "extracted": {
+        "intent": "confirm",
+        "language": "en",
+        "appliance": null,
+        "brand": null,
+        "problem": null,
+        "address": null,
+        "landmark": null,
+        "preferred_date": null,
+        "preferred_slot": null,
+        "time_expression": null,
+        "availability": "unknown",
+        "contradiction": false,
+        "ambiguous_time": false,
+        "urgency": "normal",
+        "hazard": null,
+        "pricing_question": false,
+        "do_not_call": false,
+        "needs_clarification": false,
+        "requires_human": false,
+        "clarification_question": null,
+        "notes": "review_confirmed"
+      },
+      "decision_reason": null,
+      "execution_status": "submitted",
+      "duration_ms": 42.2
+    },
+    {
+      "run_id": "9bea9bed7ebe4f0eaddf6a7989d81a4c",
+      "ai_mode": "deterministic",
+      "nodes": [
+        {
+          "node": "load_context"
+        },
+        {
+          "node": "calling_agent"
+        },
+        {
+          "node": "final_response"
+        }
+      ],
+      "extracted": {},
+      "decision_reason": "Calling Agent presented the deterministic keypad menu",
+      "execution_status": "call_started",
+      "duration_ms": 14.2
+    },
+    {
+      "run_id": "c4178bd64bbe43ba8e2ea7ed81988ef5",
+      "ai_mode": "deterministic",
+      "nodes": [
+        {
+          "node": "load_context"
+        },
+        {
+          "node": "parse_response"
+        },
+        {
+          "node": "validate_intent"
+        },
+        {
+          "node": "detail_agent"
+        },
+        {
+          "node": "validate_details"
+        },
+        {
+          "node": "clarify"
+        },
+        {
+          "node": "final_response"
+        }
+      ],
+      "extracted": {
+        "intent": "confirm",
+        "language": "en",
+        "appliance": null,
+        "brand": null,
+        "problem": null,
+        "address": null,
+        "landmark": null,
+        "preferred_date": null,
+        "preferred_slot": null,
+        "time_expression": null,
+        "availability": "unknown",
+        "contradiction": false,
+        "ambiguous_time": false,
+        "urgency": "normal",
+        "hazard": null,
+        "pricing_question": false,
+        "do_not_call": false,
+        "needs_clarification": false,
+        "requires_human": false,
+        "clarification_question": null,
+        "notes": null
+      },
+      "decision_reason": "Clarification requested before any state change",
+      "execution_status": "needs_clarification",
+      "duration_ms": 14.4
+    },
+    {
+      "run_id": "4a790d9ef7884fb09342c9fb774f37c0",
+      "ai_mode": "deterministic",
+      "nodes": [
+        {
+          "node": "load_context"
+        },
+        {
+          "node": "parse_response"
+        },
+        {
+          "node": "validate_intent"
+        },
+        {
+          "node": "detail_agent"
+        },
+        {
+          "node": "validate_details"
+        },
+        {
+          "node": "decision_agent"
+        },
+        {
+          "node": "scheduling_transaction"
+        },
+        {
+          "node": "notification_event"
+        },
+        {
+          "node": "final_response"
+        }
+      ],
+      "extracted": {
+        "intent": "confirm",
+        "language": "en",
+        "appliance": null,
+        "brand": null,
+        "problem": null,
+        "address": null,
+        "landmark": null,
+        "preferred_date": null,
+        "preferred_slot": null,
+        "time_expression": null,
+        "availability": "available",
+        "contradiction": false,
+        "ambiguous_time": false,
+        "urgency": "normal",
+        "hazard": null,
+        "pricing_question": false,
+        "do_not_call": false,
+        "needs_clarification": false,
+        "requires_human": false,
+        "clarification_question": null,
+        "notes": null
+      },
+      "decision_reason": "Customer confirmed availability; assigning the best eligible technician inside one transaction \u2192 confirmed: skill=washing_machine; load=1/6; area=match; score=105.0",
+      "execution_status": "confirmed",
+      "duration_ms": 32.8
+    }
+  ],
+  "escalations": [
+    {
+      "conversation_id": "call-7cc2334070dc4c26a059",
+      "status": "escalated"
+    },
+    {
+      "conversation_id": "call-548f0d7adc2d4ca5898a",
+      "status": "escalated"
+    },
+    {
+      "conversation_id": "call-c99b8b5493b848adb87e",
+      "status": "escalated"
+    },
+    {
+      "conversation_id": "call-bd744eb0cb5d4c0aa046",
+      "status": "escalated"
+    },
+    {
+      "conversation_id": "call-1b0b9ffc401f4b7a85a1",
+      "status": "escalated"
+    },
+    {
+      "conversation_id": "call-bc251652a12a42629fe9",
+      "status": "escalated"
+    },
+    {
+      "conversation_id": "call-99a82511c38f4db99f5c",
+      "status": "escalated"
+    },
+    {
+      "conversation_id": "call-48faf74e11fa41f590bc",
+      "status": "escalated"
+    },
+    {
+      "conversation_id": "call-3444d245c5c54e369c34",
+      "status": "escalated"
+    },
+    {
+      "conversation_id": "call-a552c922ace147b983ef",
+      "status": "escalated"
+    }
+  ]
+}

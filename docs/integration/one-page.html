@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>RepairFlow AI integration design</title>
+<style>
+@page{size:A4;margin:16mm}body{font:14px/1.45 system-ui;color:#0f172a;margin:0 auto;max-width:760px}h1{font-size:30px;margin:0}h2{font-size:17px;margin:20px 0 7px}p{margin:6px 0 12px}pre{white-space:pre-wrap;background:#eef5fa;padding:14px;border-radius:8px;font:12px/1.5 monospace}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:5px 8px;border-bottom:1px solid #cbd5e1}th{background:#eef5fa}code{font-size:12px}
+</style>
+<main><h1>RepairFlow AI integration</h1>
+<p><strong>Design proposal.</strong> RepairFlow’s simulator, agent graph and databases are implemented. The booking platform’s external API contract and scheduler coordination are proposed.</p>
+<h2>System boundaries</h2>
+<pre>Booking platform &lt;–&gt; RepairFlow API &lt;–&gt; Technician scheduler
+Telephony provider –– signed webhook ––&gt; RepairFlow API
+RepairFlow API ––&gt; LangGraph calling, detail and decision agents
+                       ├–&gt; Gemini and FAISS retrieval
+                       ├–&gt; PostgreSQL booking and decision records
+                       ├–&gt; MongoDB transcripts and runs
+                       └–&gt; Human operator cases</pre>
+<h2>Proposed APIs</h2>
+<table><thead><tr><th scope="col">Operation</th><th scope="col">Contract</th></tr></thead><tbody>
+<tr><td>Read bookings</td><td><code>GET /bookings?date=…</code> returns booking ID and version</td></tr>
+<tr><td>Initiate call</td><td><code>POST /calls</code> accepts booking ID and idempotency key</td></tr>
+<tr><td>Receive call events</td><td><code>POST /webhooks/call-events</code> accepts signed events with unique IDs</td></tr>
+<tr><td>Find slots</td><td><code>GET /availability</code> accepts skill, date and duration</td></tr>
+<tr><td>Update / cancel</td><td><code>PATCH /bookings/{id}</code> or <code>POST /bookings/{id}/cancel</code></td></tr>
+<tr><td>Notify operator</td><td>Case ID, priority, reason and conversation reference</td></tr>
+</tbody></table>
+<h2>Failure handling</h2>
+<p>Verify webhook signatures and deduplicate event IDs. Keep unanswered bookings active and queue follow-up. Retry transient telephony or database failures with bounded backoff. Route urgent cases, invalid model results and exhausted retries to an operator. If a slot conflicts or an update has a stale version, keep the original booking and offer alternatives. Store booking state in PostgreSQL and reconcile missing MongoDB history independently.</p>
+</main></html>

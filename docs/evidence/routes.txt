@@ -1,0 +1,32 @@
+/ {
+  heading: 'Coordinate appliance repair visits',
+  dclMs: 218.70000000298023,
+  fcpMs: 532,
+  layoutShiftSum: 0.00035899991426611793,
+  longTaskExcessMs: 7
+} {}
+/admin {
+  heading: 'Operations overview',
+  dclMs: 113.30000000447035,
+  fcpMs: 168,
+  layoutShiftSum: 0.000013271604938271605,
+  longTaskExcessMs: 0
+} {
+  '/api/auth/me': 1,
+  '/api/admin/overview': 1,
+  '/api/notifications/unread-count': 1,
+  '/api/events/stream': 1
+}
+/admin/appointments {
+  heading: 'Technician schedule',
+  dclMs: 111,
+  fcpMs: 152,
+  layoutShiftSum: 0.010713477433234739,
+  longTaskExcessMs: 0
+} {
+  '/api/auth/me': 1,
+  '/api/admin/schedule': 1,
+  '/api/admin/appointments': 1,
+  '/api/notifications/unread-count': 1,
+  '/api/events/stream': 1
+}

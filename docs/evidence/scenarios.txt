@@ -1,0 +1,10 @@
+[PASS] Case 1 — Customer presses 7 (1540.5 ms)
+[PASS] Case 2 — Customer does not answer (325.0 ms)
+[PASS] Case 3 — Presses 1, then says 'Actually, I will not be home.' (520.0 ms)
+[PASS] Case 4 — 'Come sometime after lunch, maybe.' (703.3 ms)
+[PASS] Case 5 — Requested slot is already full (847.6 ms)
+[PASS] Case 6 — Customer reports a burning smell (204.2 ms)
+[PASS] Case 7 — Unsupported repair cost question (302.8 ms)
+[PASS] Case 8 — 'Do not call me again.' (895.6 ms)
+
+8/8 scenarios passed

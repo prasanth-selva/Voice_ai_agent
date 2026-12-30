@@ -1,0 +1,14 @@
+{
+  "name": "RepairFlow AI — Appliance Repair",
+  "short_name": "RepairFlow",
+  "description": "Book appliance repair, confirm visits, track your technician and manage jobs.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f2742",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icon-maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}

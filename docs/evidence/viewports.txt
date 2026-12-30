@@ -1,0 +1,216 @@
+landing 1920 0 [] Coordinate appliance repair visits
+landing 1440 0 [] Coordinate appliance repair visits
+landing 1280 0 [] Coordinate appliance repair visits
+landing 1024 0 [] Coordinate appliance repair visits
+landing 768 0 [] Coordinate appliance repair visits
+landing 430 0 [] Coordinate appliance repair visits
+landing 390 0 [] Coordinate appliance repair visits
+landing 360 0 [] Coordinate appliance repair visits
+login 1920 0 [] Sign in
+login 1440 0 [] Sign in
+login 1280 0 [] Sign in
+login 1024 0 [] Sign in
+login 768 0 [] Sign in
+login 430 0 [] Sign in
+login 390 0 [] Sign in
+login 360 0 [] Sign in
+register 1920 0 [] Create customer account
+register 1440 0 [] Create customer account
+register 1280 0 [] Create customer account
+register 1024 0 [] Create customer account
+register 768 0 [] Create customer account
+register 430 0 [] Create customer account
+register 390 0 [] Create customer account
+register 360 0 [] Create customer account
+app 1920 0 [] My repairs
+app 1440 0 [] My repairs
+app 1280 0 [] My repairs
+app 1024 0 [] My repairs
+app 768 0 [] My repairs
+app 430 0 [] My repairs
+app 390 0 [] My repairs
+app 360 0 [] My repairs
+app-assistant 1920 0 [] Repair assistant
+app-assistant 1440 0 [] Repair assistant
+app-assistant 1280 0 [] Repair assistant
+app-assistant 1024 0 [] Repair assistant
+app-assistant 768 0 [] Repair assistant
+app-assistant 430 0 [] Repair assistant
+app-assistant 390 0 [] Repair assistant
+app-assistant 360 0 [] Repair assistant
+app-appointments 1920 0 [] My bookings
+app-appointments 1440 0 [] My bookings
+app-appointments 1280 0 [] My bookings
+app-appointments 1024 0 [] My bookings
+app-appointments 768 0 [] My bookings
+app-appointments 430 0 [] My bookings
+app-appointments 390 0 [] My bookings
+app-appointments 360 0 [] My bookings
+app-profile 1920 0 [] Contact preferences
+app-profile 1440 0 [] Contact preferences
+app-profile 1280 0 [] Contact preferences
+app-profile 1024 0 [] Contact preferences
+app-profile 768 0 [] Contact preferences
+app-profile 430 0 [] Contact preferences
+app-profile 390 0 [] Contact preferences
+app-profile 360 0 [] Contact preferences
+app-waitlist 1920 0 [] My waitlist offers
+app-waitlist 1440 0 [] My waitlist offers
+app-waitlist 1280 0 [] My waitlist offers
+app-waitlist 1024 0 [] My waitlist offers
+app-waitlist 768 0 [] My waitlist offers
+app-waitlist 430 0 [] My waitlist offers
+app-waitlist 390 0 [] My waitlist offers
+app-waitlist 360 0 [] My waitlist offers
+app-notifications 1920 0 [] Alerts
+app-notifications 1440 0 [] Alerts
+app-notifications 1280 0 [] Alerts
+app-notifications 1024 0 [] Alerts
+app-notifications 768 0 [] Alerts
+app-notifications 430 0 [] Alerts
+app-notifications 390 0 [] Alerts
+app-notifications 360 0 [] Alerts
+tracking 1920 0 [] Appointment details
+tracking 1440 0 [] Appointment details
+tracking 1280 0 [] Appointment details
+tracking 1024 0 [] Appointment details
+tracking 768 0 [] Appointment details
+tracking 430 0 [] Appointment details
+tracking 390 0 [] Appointment details
+tracking 360 0 [] Appointment details
+tech 1920 0 [] Assigned jobs
+tech 1440 0 [] Assigned jobs
+tech 1280 0 [] Assigned jobs
+tech 1024 0 [] Assigned jobs
+tech 768 0 [] Assigned jobs
+tech 430 0 [] Assigned jobs
+tech 390 0 [] Assigned jobs
+tech 360 0 [] Assigned jobs
+tech-schedule 1920 0 [] My schedule
+tech-schedule 1440 0 [] My schedule
+tech-schedule 1280 0 [] My schedule
+tech-schedule 1024 0 [] My schedule
+tech-schedule 768 0 [] My schedule
+tech-schedule 430 0 [] My schedule
+tech-schedule 390 0 [] My schedule
+tech-schedule 360 0 [] My schedule
+tech-profile 1920 0 [] Technician profile
+tech-profile 1440 0 [] Technician profile
+tech-profile 1280 0 [] Technician profile
+tech-profile 1024 0 [] Technician profile
+tech-profile 768 0 [] Technician profile
+tech-profile 430 0 [] Technician profile
+tech-profile 390 0 [] Technician profile
+tech-profile 360 0 [] Technician profile
+tech-notifications 1920 0 [] Alerts
+tech-notifications 1440 0 [] Alerts
+tech-notifications 1280 0 [] Alerts
+tech-notifications 1024 0 [] Alerts
+tech-notifications 768 0 [] Alerts
+tech-notifications 430 0 [] Alerts
+tech-notifications 390 0 [] Alerts
+tech-notifications 360 0 [] Alerts
+admin 1920 0 [] Operations overview
+admin 1440 0 [] Operations overview
+admin 1280 0 [] Operations overview
+admin 1024 0 [] Operations overview
+admin 768 0 [] Operations overview
+admin 430 0 [] Operations overview
+admin 390 0 [] Operations overview
+admin 360 0 [] Operations overview
+admin-alerts 1920 0 [] Alerts
+admin-alerts 1440 0 [] Alerts
+admin-alerts 1280 0 [] Alerts
+admin-alerts 1024 0 [] Alerts
+admin-alerts 768 0 [] Alerts
+admin-alerts 430 0 [] Alerts
+admin-alerts 390 0 [] Alerts
+admin-alerts 360 0 [] Alerts
+admin-appointments 1920 0 [] Technician schedule
+admin-appointments 1440 0 [] Technician schedule
+admin-appointments 1280 0 [] Technician schedule
+admin-appointments 1024 0 [] Technician schedule
+admin-appointments 768 0 [] Technician schedule
+admin-appointments 430 0 [] Technician schedule
+admin-appointments 390 0 [] Technician schedule
+admin-appointments 360 0 [] Technician schedule
+admin-calls 1920 0 [] Calls and agent workflow
+admin-calls 1440 0 [] Calls and agent workflow
+admin-calls 1280 0 [] Calls and agent workflow
+admin-calls 1024 0 [] Calls and agent workflow
+admin-calls 768 0 [] Calls and agent workflow
+admin-calls 430 0 [] Calls and agent workflow
+admin-calls 390 0 [] Calls and agent workflow
+admin-calls 360 0 [] Calls and agent workflow
+admin-handoffs 1920 0 [] Human handoffs
+admin-handoffs 1440 0 [] Human handoffs
+admin-handoffs 1280 0 [] Human handoffs
+admin-handoffs 1024 0 [] Human handoffs
+admin-handoffs 768 0 [] Human handoffs
+admin-handoffs 430 0 [] Human handoffs
+admin-handoffs 390 0 [] Human handoffs
+admin-handoffs 360 0 [] Human handoffs
+admin-knowledge 1920 0 [] Service knowledge base
+admin-knowledge 1440 0 [] Service knowledge base
+admin-knowledge 1280 0 [] Service knowledge base
+admin-knowledge 1024 0 [] Service knowledge base
+admin-knowledge 768 0 [] Service knowledge base
+admin-knowledge 430 0 [] Service knowledge base
+admin-knowledge 390 0 [] Service knowledge base
+admin-knowledge 360 0 [] Service knowledge base
+admin-technicians 1920 0 [] Technicians
+admin-technicians 1440 0 [] Technicians
+admin-technicians 1280 0 [] Technicians
+admin-technicians 1024 0 [] Technicians
+admin-technicians 768 0 [] Technicians
+admin-technicians 430 0 [] Technicians
+admin-technicians 390 0 [] Technicians
+admin-technicians 360 0 [] Technicians
+admin-system 1920 0 [] System status
+admin-system 1440 0 [] System status
+admin-system 1280 0 [] System status
+admin-system 1024 0 [] System status
+admin-system 768 0 [] System status
+admin-system 430 0 [] System status
+admin-system 390 0 [] System status
+admin-system 360 0 [] System status
+admin-notifications 1920 0 [] Notification outbox
+admin-notifications 1440 0 [] Notification outbox
+admin-notifications 1280 0 [] Notification outbox
+admin-notifications 1024 0 [] Notification outbox
+admin-notifications 768 0 [] Notification outbox
+admin-notifications 430 0 [] Notification outbox
+admin-notifications 390 0 [] Notification outbox
+admin-notifications 360 0 [] Notification outbox
+admin-settings 1920 0 [] Runtime settings
+admin-settings 1440 0 [] Runtime settings
+admin-settings 1280 0 [] Runtime settings
+admin-settings 1024 0 [] Runtime settings
+admin-settings 768 0 [] Runtime settings
+admin-settings 430 0 [] Runtime settings
+admin-settings 390 0 [] Runtime settings
+admin-settings 360 0 [] Runtime settings
+admin-analytics 1920 0 [] Operations analytics
+admin-analytics 1440 0 [] Operations analytics
+admin-analytics 1280 0 [] Operations analytics
+admin-analytics 1024 0 [] Operations analytics
+admin-analytics 768 0 [] Operations analytics
+admin-analytics 430 0 [] Operations analytics
+admin-analytics 390 0 [] Operations analytics
+admin-analytics 360 0 [] Operations analytics
+admin-scenarios 1920 0 [] Test scenario lab
+admin-scenarios 1440 0 [] Test scenario lab
+admin-scenarios 1280 0 [] Test scenario lab
+admin-scenarios 1024 0 [] Test scenario lab
+admin-scenarios 768 0 [] Test scenario lab
+admin-scenarios 430 0 [] Test scenario lab
+admin-scenarios 390 0 [] Test scenario lab
+admin-scenarios 360 0 [] Test scenario lab
+admin-waitlist 1920 0 [] Waiting list
+admin-waitlist 1440 0 [] Waiting list
+admin-waitlist 1280 0 [] Waiting list
+admin-waitlist 1024 0 [] Waiting list
+admin-waitlist 768 0 [] Waiting list
+admin-waitlist 430 0 [] Waiting list
+admin-waitlist 390 0 [] Waiting list
+admin-waitlist 360 0 [] Waiting list

@@ -1,0 +1,20 @@
+<!doctype html><meta charset=utf-8><style>
+    body{margin:38px 90px;background:#f2f6fc;color:#101c34;font:24px sans-serif}
+    b{color:#204fc8;font-size:19px;letter-spacing:2px}
+    h1{margin:18px 0 34px;font-size:46px}
+    pre{padding:26px 32px;background:white;border-radius:14px;font:21px/1.33 monospace;white-space:pre-wrap}
+    pre:first-of-type{background:#101c34;color:#edf4ff}
+    </style><b>REPAIRFLOW AI &nbsp; / &nbsp; LOCAL DEMO DATA</b><h1>MongoDB   /   Human handoff</h1><pre>db.conversations.findOne({escalated: true},
+  {_id: 0, conversation_id: 1, status: 1, channel: 1, messages: {$slice: -2}})</pre>Saved conversation · last two messages, content only<pre>{
+  &quot;conversation_id&quot;: &quot;call-7cc2334070dc4c26a059&quot;,
+  &quot;channel&quot;: &quot;call&quot;,
+  &quot;messages&quot;: [
+    {
+      &quot;content&quot;: &quot;7&quot;
+    },
+    {
+      &quot;content&quot;: &quot;I am not able to resolve this safely here, so I have created a priority request for a human coordinator (reference HD-86EC74EC). They will review this case.&quot;
+    }
+  ],
+  &quot;status&quot;: &quot;escalated&quot;
+}</pre>

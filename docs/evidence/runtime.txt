@@ -1,0 +1,9 @@
+compose valid
+{"status":"ready","check":"readiness","dependencies":{"postgresql":{"status":"ok","latency_ms":9.5},"mongodb":{"status":"ok","latency_ms":1.7},"redis":{"status":"not_configured","latency_ms":null}},"ai_mode":"deterministic"}
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+0002_preserve_handoff_slots (head)
+Checked 109 packages in 6ms
+All installed packages are compatible
+All checks passed!
+All checks passed!

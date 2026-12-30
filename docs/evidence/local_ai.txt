@@ -1,0 +1,2 @@
+parse_deterministic ms median/p95 0.141 0.281
+search ms median/p95 0.826 1.517

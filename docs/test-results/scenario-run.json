@@ -1,0 +1,2734 @@
+[
+  {
+    "case_id": "case1",
+    "title": "Case 1 \u2014 Customer presses 7",
+    "expected": "Invalid keypad input handled safely; bounded retry then human escalation; every response persisted.",
+    "input": "DTMF '7' three times on the confirmation call",
+    "actual": {
+      "replies": [
+        "That option is not valid. Press 1 to confirm, press 2 to cancel, or press 3 to reschedule.",
+        "That option is not valid. Press 1 to confirm, press 2 to cancel, or press 3 to reschedule.",
+        "I am not able to resolve this safely here, so I have created a priority request for a human coordinator (reference HD-2E0E5413). They will review this case."
+      ],
+      "execution_states": [
+        "needs_clarification",
+        "needs_clarification",
+        "escalated"
+      ],
+      "appointment_status": "human_assistance_required",
+      "job_status": null,
+      "technician_id": null,
+      "reference": "RF-569DA79F",
+      "graph_runs": [
+        {
+          "run_id": "a1e9db442e454e3eb581d813415895a5",
+          "nodes": [
+            {
+              "node": "load_context",
+              "summary": "Loaded RF-569DA79F status=pending_confirmation slot=2026-12-31 16:00-17:00",
+              "at": "2026-12-29T09:42:48.083290+00:00"
+            },
+            {
+              "node": "parse_response",
+              "summary": "intent=invalid hazard=None availability=unknown contradiction=False ambiguous=False",
+              "at": "2026-12-29T09:42:48.088341+00:00"
+            },
+            {
+              "node": "validate_intent",
+              "summary": "invalid keypad input",
+              "at": "2026-12-29T09:42:48.091703+00:00"
+            },
+            {
+              "node": "human_handoff",
+              "summary": "created HD-2E0E5413 severity=normal reason=Unresolved clarification after 2 attempts (intent=invalid)",
+              "at": "2026-12-29T09:42:48.201910+00:00"
+            },
+            {
+              "node": "final_response",
+              "summary": "status=escalated reply_chars=156",
+              "at": "2026-12-29T09:42:48.208099+00:00"
+            }
+          ],
+          "reason": null,
+          "duration_ms": 229.6
+        },
+        {
+          "run_id": "7fc0663f54b847dab60e41409419db05",
+          "nodes": [
+            {
+              "node": "load_context",
+              "summary": "Loaded RF-569DA79F status=pending_confirmation slot=2026-12-31 16:00-17:00",
+              "at": "2026-12-29T09:42:47.819105+00:00"
+            },
+            {
+              "node": "parse_response",
+              "summary": "intent=invalid hazard=None availability=unknown contradiction=False ambiguous=False",
+              "at": "2026-12-29T09:42:47.830074+00:00"
+            },
+            {
+              "node": "validate_intent",
+              "summary": "invalid keypad input",
+              "at": "2026-12-29T09:42:47.832654+00:00"
+            },
+            {
+              "node": "clarify",
+              "summary": "clarification 2/2",
+              "at": "2026-12-29T09:42:47.837934+00:00"
+            },
+            {
+              "node": "final_response",
+              "summary": "status=needs_clarification reply_chars=90",
+              "at": "2026-12-29T09:42:47.842266+00:00"
+            }
+          ],
+          "reason": "Clarification requested before any state change",
+          "duration_ms": 99.3
+        },
+        {
+          "run_id": "2eb38380041245bda831024eed3fc472",
+          "nodes": [
+            {
+              "node": "load_context",
+              "summary": "Loaded RF-569DA79F status=pending_confirmation slot=2026-12-31 16:00-17:00",
+              "at": "2026-12-29T09:42:47.624363+00:00"
+            },
+            {
+              "node": "parse_response",
+              "summary": "intent=invalid hazard=None availability=unknown contradiction=False ambiguous=False",
+              "at": "2026-12-29T09:42:47.636816+00:00"
+            },
+            {
+              "node": "validate_intent",
+              "summary": "invalid keypad input",
+              "at": "2026-12-29T09:42:47.647172+00:00"
+            },
+            {
+              "node": "clarify",
+              "summary": "clarification 1/2",
+              "at": "2026-12-29T09:42:47.671052+00:00"
+            },
+            {
+              "node": "final_response",
+              "summary": "status=needs_clarification reply_chars=90",
+              "at": "2026-12-29T09:42:47.671999+00:00"
+            }
+          ],
+          "reason": "Clarification requested before any state change",
+          "duration_ms": 83.5
+        },
+        {
+          "run_id": "b790bed91848411b96fb555b5c028580",
+          "nodes": [
+            {
+              "node": "load_context",
+              "summary": "Loaded RF-569DA79F status=pending_confirmation slot=2026-12-31 16:00-17:00",
+              "at": "2026-12-29T09:42:47.467097+00:00"
+            },
+            {
+              "node": "calling_agent",
+              "summary": "Greeting delivered in en",
+              "at": "2026-12-29T09:42:47.473464+00:00"
+            },
+            {
+              "node": "final_response",
+              "summary": "status=call_started reply_chars=196",
+              "at": "2026-12-29T09:42:47.474701+00:00"
+            }
+          ],
+          "reason": "Calling Agent presented the deterministic keypad menu",
+          "duration_ms": 69.3
+        }
+      ],
+      "attempts": [
+        {
+          "id": "084be728-39f9-42d0-898d-05c5b3fe4414",
+          "attempt_number": 1,
+          "status": "completed",
+          "outcome": "escalated"
+        }
+      ],
+      "attempt_status": "completed",
+      "attempt_outcome": "escalated",
+      "call_responses": 3,
+      "handoffs": [
+        {
+          "reference": "HD-2E0E5413",
+          "reason": "Unresolved clarification after 2 attempts (intent=invalid)",
+          "severity": "normal",
+          "status": "open"
+        }
+      ],
+      "assignment_count": 0,
+      "do_not_call": false,
+      "outbox_event_types": [
+        "CONFIRMATION_CALL_REQUESTED",
+        "HUMAN_HANDOFF_REQUIRED"
+      ],
+      "responses_persisted": true,
+      "bounded_retry_then_escalation": true
+    },
+    "passed": true,
+    "evidence": {
+      "replies": [
+        "That option is not valid. Press 1 to confirm, press 2 to cancel, or press 3 to reschedule.",
+        "That option is not valid. Press 1 to confirm, press 2 to cancel, or press 3 to reschedule.",
+        "I am not able to resolve this safely here, so I have created a priority request for a human coordinator (reference HD-2E0E5413). They will review this case."
+      ],
+      "db": {
+        "execution_states": [
+          "needs_clarification",
+          "needs_clarification",
+          "escalated"
+        ],
+        "appointment_status": "human_assistance_required",
+        "job_status": null,
+        "technician_id": null,
+        "reference": "RF-569DA79F",
+        "graph_runs": [
+          {
+            "run_id": "a1e9db442e454e3eb581d813415895a5",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-569DA79F status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:48.083290+00:00"
+              },
+              {
+                "node": "parse_response",
+                "summary": "intent=invalid hazard=None availability=unknown contradiction=False ambiguous=False",
+                "at": "2026-12-29T09:42:48.088341+00:00"
+              },
+              {
+                "node": "validate_intent",
+                "summary": "invalid keypad input",
+                "at": "2026-12-29T09:42:48.091703+00:00"
+              },
+              {
+                "node": "human_handoff",
+                "summary": "created HD-2E0E5413 severity=normal reason=Unresolved clarification after 2 attempts (intent=invalid)",
+                "at": "2026-12-29T09:42:48.201910+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=escalated reply_chars=156",
+                "at": "2026-12-29T09:42:48.208099+00:00"
+              }
+            ],
+            "reason": null,
+            "duration_ms": 229.6
+          },
+          {
+            "run_id": "7fc0663f54b847dab60e41409419db05",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-569DA79F status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:47.819105+00:00"
+              },
+              {
+                "node": "parse_response",
+                "summary": "intent=invalid hazard=None availability=unknown contradiction=False ambiguous=False",
+                "at": "2026-12-29T09:42:47.830074+00:00"
+              },
+              {
+                "node": "validate_intent",
+                "summary": "invalid keypad input",
+                "at": "2026-12-29T09:42:47.832654+00:00"
+              },
+              {
+                "node": "clarify",
+                "summary": "clarification 2/2",
+                "at": "2026-12-29T09:42:47.837934+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=needs_clarification reply_chars=90",
+                "at": "2026-12-29T09:42:47.842266+00:00"
+              }
+            ],
+            "reason": "Clarification requested before any state change",
+            "duration_ms": 99.3
+          },
+          {
+            "run_id": "2eb38380041245bda831024eed3fc472",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-569DA79F status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:47.624363+00:00"
+              },
+              {
+                "node": "parse_response",
+                "summary": "intent=invalid hazard=None availability=unknown contradiction=False ambiguous=False",
+                "at": "2026-12-29T09:42:47.636816+00:00"
+              },
+              {
+                "node": "validate_intent",
+                "summary": "invalid keypad input",
+                "at": "2026-12-29T09:42:47.647172+00:00"
+              },
+              {
+                "node": "clarify",
+                "summary": "clarification 1/2",
+                "at": "2026-12-29T09:42:47.671052+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=needs_clarification reply_chars=90",
+                "at": "2026-12-29T09:42:47.671999+00:00"
+              }
+            ],
+            "reason": "Clarification requested before any state change",
+            "duration_ms": 83.5
+          },
+          {
+            "run_id": "b790bed91848411b96fb555b5c028580",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-569DA79F status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:47.467097+00:00"
+              },
+              {
+                "node": "calling_agent",
+                "summary": "Greeting delivered in en",
+                "at": "2026-12-29T09:42:47.473464+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=call_started reply_chars=196",
+                "at": "2026-12-29T09:42:47.474701+00:00"
+              }
+            ],
+            "reason": "Calling Agent presented the deterministic keypad menu",
+            "duration_ms": 69.3
+          }
+        ],
+        "attempts": [
+          {
+            "id": "084be728-39f9-42d0-898d-05c5b3fe4414",
+            "attempt_number": 1,
+            "status": "completed",
+            "outcome": "escalated"
+          }
+        ],
+        "attempt_status": "completed",
+        "attempt_outcome": "escalated",
+        "call_responses": 3,
+        "handoffs": [
+          {
+            "reference": "HD-2E0E5413",
+            "reason": "Unresolved clarification after 2 attempts (intent=invalid)",
+            "severity": "normal",
+            "status": "open"
+          }
+        ],
+        "assignment_count": 0,
+        "do_not_call": false,
+        "outbox_event_types": [
+          "CONFIRMATION_CALL_REQUESTED",
+          "HUMAN_HANDOFF_REQUIRED"
+        ],
+        "responses_persisted": true,
+        "bounded_retry_then_escalation": true
+      }
+    },
+    "duration_ms": 1540.5
+  },
+  {
+    "case_id": "case2",
+    "title": "Case 2 \u2014 Customer does not answer",
+    "expected": "Appointment stays pending; attempt recorded as no_answer; bounded retry attempt scheduled.",
+    "input": "Confirmation call with no answer",
+    "actual": {
+      "replies": [
+        "We could not reach you just now. Your appointment remains pending. We will try the confirmation call again later."
+      ],
+      "execution_status": "no_answer",
+      "appointment_status": "pending_confirmation",
+      "job_status": null,
+      "technician_id": null,
+      "reference": "RF-1AE16EB8",
+      "graph_runs": [
+        {
+          "run_id": "1291fb172eac420cbb477b92ec172cc3",
+          "nodes": [
+            {
+              "node": "load_context",
+              "summary": "Loaded RF-1AE16EB8 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+              "at": "2026-12-29T09:42:48.494097+00:00"
+            },
+            {
+              "node": "parse_response",
+              "summary": "intent=no_answer hazard=None availability=unknown contradiction=False ambiguous=False",
+              "at": "2026-12-29T09:42:48.499233+00:00"
+            },
+            {
+              "node": "validate_intent",
+              "summary": "no answer recorded",
+              "at": "2026-12-29T09:42:48.501122+00:00"
+            },
+            {
+              "node": "detail_agent",
+              "summary": "collected=[] needs_clarification=False",
+              "at": "2026-12-29T09:42:48.506851+00:00"
+            },
+            {
+              "node": "validate_details",
+              "summary": "validated intent=no_answer availability_confirmed=False needs_clarification=False",
+              "at": "2026-12-29T09:42:48.509575+00:00"
+            },
+            {
+              "node": "decision_agent",
+              "summary": "action=record_no_answer reason=No answer: appointment stays pending; bounded retry policy applies",
+              "at": "2026-12-29T09:42:48.512322+00:00"
+            },
+            {
+              "node": "scheduling_transaction",
+              "summary": "action=record_no_answer status=no_answer",
+              "at": "2026-12-29T09:42:48.551738+00:00"
+            },
+            {
+              "node": "notification_event",
+              "summary": "outbox events committed with status=no_answer",
+              "at": "2026-12-29T09:42:48.553858+00:00"
+            },
+            {
+              "node": "final_response",
+              "summary": "status=no_answer reply_chars=113",
+              "at": "2026-12-29T09:42:48.555335+00:00"
+            }
+          ],
+          "reason": "No answer recorded; appointment remains pending_confirmation; retry 2/3 scheduled",
+          "duration_ms": 72.4
+        },
+        {
+          "run_id": "e5a06f1f64af4e9c940caf15f2efde1a",
+          "nodes": [
+            {
+              "node": "load_context",
+              "summary": "Loaded RF-1AE16EB8 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+              "at": "2026-12-29T09:42:48.429901+00:00"
+            },
+            {
+              "node": "calling_agent",
+              "summary": "Greeting delivered in en",
+              "at": "2026-12-29T09:42:48.432976+00:00"
+            },
+            {
+              "node": "final_response",
+              "summary": "status=call_started reply_chars=196",
+              "at": "2026-12-29T09:42:48.435815+00:00"
+            }
+          ],
+          "reason": "Calling Agent presented the deterministic keypad menu",
+          "duration_ms": 37.1
+        }
+      ],
+      "attempts": [
+        {
+          "id": "5b56948d-860b-42b0-9696-ae74659882b3",
+          "attempt_number": 1,
+          "status": "no_answer",
+          "outcome": "no_answer"
+        },
+        {
+          "id": "40425a27-9827-49a1-8d91-3267e0c25205",
+          "attempt_number": 2,
+          "status": "initiated",
+          "outcome": null
+        }
+      ],
+      "attempt_status": "no_answer",
+      "attempt_outcome": "no_answer",
+      "call_responses": 1,
+      "handoffs": [],
+      "assignment_count": 0,
+      "do_not_call": false,
+      "outbox_event_types": [
+        "CONFIRMATION_CALL_REQUESTED",
+        "CONFIRMATION_CALL_REQUESTED"
+      ],
+      "retry_attempt_scheduled": true,
+      "appointment_remains_pending": true
+    },
+    "passed": true,
+    "evidence": {
+      "replies": [
+        "We could not reach you just now. Your appointment remains pending. We will try the confirmation call again later."
+      ],
+      "db": {
+        "execution_status": "no_answer",
+        "appointment_status": "pending_confirmation",
+        "job_status": null,
+        "technician_id": null,
+        "reference": "RF-1AE16EB8",
+        "graph_runs": [
+          {
+            "run_id": "1291fb172eac420cbb477b92ec172cc3",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-1AE16EB8 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:48.494097+00:00"
+              },
+              {
+                "node": "parse_response",
+                "summary": "intent=no_answer hazard=None availability=unknown contradiction=False ambiguous=False",
+                "at": "2026-12-29T09:42:48.499233+00:00"
+              },
+              {
+                "node": "validate_intent",
+                "summary": "no answer recorded",
+                "at": "2026-12-29T09:42:48.501122+00:00"
+              },
+              {
+                "node": "detail_agent",
+                "summary": "collected=[] needs_clarification=False",
+                "at": "2026-12-29T09:42:48.506851+00:00"
+              },
+              {
+                "node": "validate_details",
+                "summary": "validated intent=no_answer availability_confirmed=False needs_clarification=False",
+                "at": "2026-12-29T09:42:48.509575+00:00"
+              },
+              {
+                "node": "decision_agent",
+                "summary": "action=record_no_answer reason=No answer: appointment stays pending; bounded retry policy applies",
+                "at": "2026-12-29T09:42:48.512322+00:00"
+              },
+              {
+                "node": "scheduling_transaction",
+                "summary": "action=record_no_answer status=no_answer",
+                "at": "2026-12-29T09:42:48.551738+00:00"
+              },
+              {
+                "node": "notification_event",
+                "summary": "outbox events committed with status=no_answer",
+                "at": "2026-12-29T09:42:48.553858+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=no_answer reply_chars=113",
+                "at": "2026-12-29T09:42:48.555335+00:00"
+              }
+            ],
+            "reason": "No answer recorded; appointment remains pending_confirmation; retry 2/3 scheduled",
+            "duration_ms": 72.4
+          },
+          {
+            "run_id": "e5a06f1f64af4e9c940caf15f2efde1a",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-1AE16EB8 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:48.429901+00:00"
+              },
+              {
+                "node": "calling_agent",
+                "summary": "Greeting delivered in en",
+                "at": "2026-12-29T09:42:48.432976+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=call_started reply_chars=196",
+                "at": "2026-12-29T09:42:48.435815+00:00"
+              }
+            ],
+            "reason": "Calling Agent presented the deterministic keypad menu",
+            "duration_ms": 37.1
+          }
+        ],
+        "attempts": [
+          {
+            "id": "5b56948d-860b-42b0-9696-ae74659882b3",
+            "attempt_number": 1,
+            "status": "no_answer",
+            "outcome": "no_answer"
+          },
+          {
+            "id": "40425a27-9827-49a1-8d91-3267e0c25205",
+            "attempt_number": 2,
+            "status": "initiated",
+            "outcome": null
+          }
+        ],
+        "attempt_status": "no_answer",
+        "attempt_outcome": "no_answer",
+        "call_responses": 1,
+        "handoffs": [],
+        "assignment_count": 0,
+        "do_not_call": false,
+        "outbox_event_types": [
+          "CONFIRMATION_CALL_REQUESTED",
+          "CONFIRMATION_CALL_REQUESTED"
+        ],
+        "retry_attempt_scheduled": true,
+        "appointment_remains_pending": true
+      }
+    },
+    "duration_ms": 325.0
+  },
+  {
+    "case_id": "case3",
+    "title": "Case 3 \u2014 Presses 1, then says 'Actually, I will not be home.'",
+    "expected": "Contradiction detected; availability clarified; invalid confirmation is not finalized.",
+    "input": "DTMF '1' then text 'Actually, I will not be home.'",
+    "actual": {
+      "replies": [
+        "Just to verify: will you be home during the 2026-12-31 16:00-17:00 visit? Reply YES or press 1 again to confirm. Or tell me if you want to reschedule or cancel.",
+        "Just to verify: will you be home during the 2026-12-31 16:00-17:00 visit? Reply YES or press 1 again to confirm. Or tell me if you want to reschedule or cancel.",
+        "Your visit (RF-CDB5ED61) on 2026-12-31 at 16:00-17:00 is cancelled and the slot is released. No matching waiting-list customer was found for this slot."
+      ],
+      "after_press_1": {
+        "status": "pending_confirmation",
+        "assignments": 0
+      },
+      "after_contradiction": {
+        "appointment_status": "pending_confirmation",
+        "job_status": null,
+        "technician_id": null,
+        "reference": "RF-CDB5ED61",
+        "graph_runs": [
+          {
+            "run_id": "600479a045d840a6b136cbbd7ebf4d15",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-CDB5ED61 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:48.846300+00:00"
+              },
+              {
+                "node": "parse_response",
+                "summary": "intent=confirm hazard=None availability=not_available contradiction=True ambiguous=False",
+                "at": "2026-12-29T09:42:48.852291+00:00"
+              },
+              {
+                "node": "validate_intent",
+                "summary": "intent=confirm errors=['contradictory_availability']",
+                "at": "2026-12-29T09:42:48.854049+00:00"
+              },
+              {
+                "node": "detail_agent",
+                "summary": "collected=[] needs_clarification=True",
+                "at": "2026-12-29T09:42:48.858182+00:00"
+              },
+              {
+                "node": "validate_details",
+                "summary": "validated intent=confirm availability_confirmed=False needs_clarification=True",
+                "at": "2026-12-29T09:42:48.858942+00:00"
+              },
+              {
+                "node": "clarify",
+                "summary": "clarification 0/2",
+                "at": "2026-12-29T09:42:48.871937+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=needs_clarification reply_chars=160",
+                "at": "2026-12-29T09:42:48.874214+00:00"
+              }
+            ],
+            "reason": "Clarification requested before any state change",
+            "duration_ms": 36.3
+          },
+          {
+            "run_id": "b47feb9767874ff6af35f19431cc575e",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-CDB5ED61 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:48.768604+00:00"
+              },
+              {
+                "node": "parse_response",
+                "summary": "intent=confirm hazard=None availability=unknown contradiction=False ambiguous=False",
+                "at": "2026-12-29T09:42:48.775104+00:00"
+              },
+              {
+                "node": "validate_intent",
+                "summary": "intent=confirm errors=none",
+                "at": "2026-12-29T09:42:48.776345+00:00"
+              },
+              {
+                "node": "detail_agent",
+                "summary": "collected=[] needs_clarification=True",
+                "at": "2026-12-29T09:42:48.777456+00:00"
+              },
+              {
+                "node": "validate_details",
+                "summary": "validated intent=confirm availability_confirmed=False needs_clarification=True",
+                "at": "2026-12-29T09:42:48.778272+00:00"
+              },
+              {
+                "node": "clarify",
+                "summary": "clarification 0/2",
+                "at": "2026-12-29T09:42:48.798652+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=needs_clarification reply_chars=160",
+                "at": "2026-12-29T09:42:48.799487+00:00"
+              }
+            ],
+            "reason": "Clarification requested before any state change",
+            "duration_ms": 49.3
+          },
+          {
+            "run_id": "30e27dad9de54fc78451898a582cc25f",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-CDB5ED61 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:48.724062+00:00"
+              },
+              {
+                "node": "calling_agent",
+                "summary": "Greeting delivered in en",
+                "at": "2026-12-29T09:42:48.725506+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=call_started reply_chars=196",
+                "at": "2026-12-29T09:42:48.726293+00:00"
+              }
+            ],
+            "reason": "Calling Agent presented the deterministic keypad menu",
+            "duration_ms": 13.2
+          }
+        ],
+        "attempts": [
+          {
+            "id": "939daf09-3866-49c0-87a0-cfd41d714e80",
+            "attempt_number": 1,
+            "status": "in_progress",
+            "outcome": null
+          }
+        ],
+        "attempt_status": "in_progress",
+        "attempt_outcome": null,
+        "call_responses": 2,
+        "handoffs": [],
+        "assignment_count": 0,
+        "do_not_call": false,
+        "outbox_event_types": [
+          "CONFIRMATION_CALL_REQUESTED"
+        ]
+      },
+      "after_clarification_cancel": {
+        "appointment_status": "cancelled",
+        "job_status": null,
+        "technician_id": null,
+        "reference": "RF-CDB5ED61",
+        "graph_runs": [
+          {
+            "run_id": "c011a71dbf3b4807a555004db3bc5b06",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-CDB5ED61 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:48.965842+00:00"
+              },
+              {
+                "node": "parse_response",
+                "summary": "intent=cancel hazard=None availability=unknown contradiction=False ambiguous=False",
+                "at": "2026-12-29T09:42:48.968954+00:00"
+              },
+              {
+                "node": "validate_intent",
+                "summary": "intent=cancel errors=none",
+                "at": "2026-12-29T09:42:48.972426+00:00"
+              },
+              {
+                "node": "detail_agent",
+                "summary": "collected=[] needs_clarification=False",
+                "at": "2026-12-29T09:42:48.976172+00:00"
+              },
+              {
+                "node": "validate_details",
+                "summary": "validated intent=cancel availability_confirmed=False needs_clarification=False",
+                "at": "2026-12-29T09:42:48.977647+00:00"
+              },
+              {
+                "node": "decision_agent",
+                "summary": "action=cancel_appointment reason=Customer explicitly cancelled; release the slot and offer it to the waiting list",
+                "at": "2026-12-29T09:42:48.978895+00:00"
+              },
+              {
+                "node": "scheduling_transaction",
+                "summary": "action=cancel_appointment status=cancelled",
+                "at": "2026-12-29T09:42:49.053456+00:00"
+              },
+              {
+                "node": "waitlist_processing",
+                "summary": "offer_created=False",
+                "at": "2026-12-29T09:42:49.079084+00:00"
+              },
+              {
+                "node": "notification_event",
+                "summary": "outbox events committed with status=cancelled",
+                "at": "2026-12-29T09:42:49.080176+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=cancelled reply_chars=151",
+                "at": "2026-12-29T09:42:49.081817+00:00"
+              }
+            ],
+            "reason": "Customer explicitly cancelled; release the slot and offer it to the waiting list \u2192 cancelled; slot released",
+            "duration_ms": 144.4
+          },
+          {
+            "run_id": "600479a045d840a6b136cbbd7ebf4d15",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-CDB5ED61 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:48.846300+00:00"
+              },
+              {
+                "node": "parse_response",
+                "summary": "intent=confirm hazard=None availability=not_available contradiction=True ambiguous=False",
+                "at": "2026-12-29T09:42:48.852291+00:00"
+              },
+              {
+                "node": "validate_intent",
+                "summary": "intent=confirm errors=['contradictory_availability']",
+                "at": "2026-12-29T09:42:48.854049+00:00"
+              },
+              {
+                "node": "detail_agent",
+                "summary": "collected=[] needs_clarification=True",
+                "at": "2026-12-29T09:42:48.858182+00:00"
+              },
+              {
+                "node": "validate_details",
+                "summary": "validated intent=confirm availability_confirmed=False needs_clarification=True",
+                "at": "2026-12-29T09:42:48.858942+00:00"
+              },
+              {
+                "node": "clarify",
+                "summary": "clarification 0/2",
+                "at": "2026-12-29T09:42:48.871937+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=needs_clarification reply_chars=160",
+                "at": "2026-12-29T09:42:48.874214+00:00"
+              }
+            ],
+            "reason": "Clarification requested before any state change",
+            "duration_ms": 36.3
+          },
+          {
+            "run_id": "b47feb9767874ff6af35f19431cc575e",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-CDB5ED61 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:48.768604+00:00"
+              },
+              {
+                "node": "parse_response",
+                "summary": "intent=confirm hazard=None availability=unknown contradiction=False ambiguous=False",
+                "at": "2026-12-29T09:42:48.775104+00:00"
+              },
+              {
+                "node": "validate_intent",
+                "summary": "intent=confirm errors=none",
+                "at": "2026-12-29T09:42:48.776345+00:00"
+              },
+              {
+                "node": "detail_agent",
+                "summary": "collected=[] needs_clarification=True",
+                "at": "2026-12-29T09:42:48.777456+00:00"
+              },
+              {
+                "node": "validate_details",
+                "summary": "validated intent=confirm availability_confirmed=False needs_clarification=True",
+                "at": "2026-12-29T09:42:48.778272+00:00"
+              },
+              {
+                "node": "clarify",
+                "summary": "clarification 0/2",
+                "at": "2026-12-29T09:42:48.798652+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=needs_clarification reply_chars=160",
+                "at": "2026-12-29T09:42:48.799487+00:00"
+              }
+            ],
+            "reason": "Clarification requested before any state change",
+            "duration_ms": 49.3
+          },
+          {
+            "run_id": "30e27dad9de54fc78451898a582cc25f",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-CDB5ED61 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:48.724062+00:00"
+              },
+              {
+                "node": "calling_agent",
+                "summary": "Greeting delivered in en",
+                "at": "2026-12-29T09:42:48.725506+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=call_started reply_chars=196",
+                "at": "2026-12-29T09:42:48.726293+00:00"
+              }
+            ],
+            "reason": "Calling Agent presented the deterministic keypad menu",
+            "duration_ms": 13.2
+          }
+        ],
+        "attempts": [
+          {
+            "id": "939daf09-3866-49c0-87a0-cfd41d714e80",
+            "attempt_number": 1,
+            "status": "completed",
+            "outcome": "cancelled"
+          }
+        ],
+        "attempt_status": "completed",
+        "attempt_outcome": "cancelled",
+        "call_responses": 3,
+        "handoffs": [],
+        "assignment_count": 0,
+        "do_not_call": false,
+        "outbox_event_types": [
+          "CONFIRMATION_CALL_REQUESTED",
+          "APPOINTMENT_CANCELLED"
+        ]
+      },
+      "verification_requested": true,
+      "contradiction_detected_and_clarified": true,
+      "invalid_confirmation_not_finalized": true,
+      "clarification_resolved_safely": true
+    },
+    "passed": true,
+    "evidence": {
+      "replies": [
+        "Just to verify: will you be home during the 2026-12-31 16:00-17:00 visit? Reply YES or press 1 again to confirm. Or tell me if you want to reschedule or cancel.",
+        "Just to verify: will you be home during the 2026-12-31 16:00-17:00 visit? Reply YES or press 1 again to confirm. Or tell me if you want to reschedule or cancel.",
+        "Your visit (RF-CDB5ED61) on 2026-12-31 at 16:00-17:00 is cancelled and the slot is released. No matching waiting-list customer was found for this slot."
+      ],
+      "db": {
+        "after_press_1": {
+          "status": "pending_confirmation",
+          "assignments": 0
+        },
+        "after_contradiction": {
+          "appointment_status": "pending_confirmation",
+          "job_status": null,
+          "technician_id": null,
+          "reference": "RF-CDB5ED61",
+          "graph_runs": [
+            {
+              "run_id": "600479a045d840a6b136cbbd7ebf4d15",
+              "nodes": [
+                {
+                  "node": "load_context",
+                  "summary": "Loaded RF-CDB5ED61 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                  "at": "2026-12-29T09:42:48.846300+00:00"
+                },
+                {
+                  "node": "parse_response",
+                  "summary": "intent=confirm hazard=None availability=not_available contradiction=True ambiguous=False",
+                  "at": "2026-12-29T09:42:48.852291+00:00"
+                },
+                {
+                  "node": "validate_intent",
+                  "summary": "intent=confirm errors=['contradictory_availability']",
+                  "at": "2026-12-29T09:42:48.854049+00:00"
+                },
+                {
+                  "node": "detail_agent",
+                  "summary": "collected=[] needs_clarification=True",
+                  "at": "2026-12-29T09:42:48.858182+00:00"
+                },
+                {
+                  "node": "validate_details",
+                  "summary": "validated intent=confirm availability_confirmed=False needs_clarification=True",
+                  "at": "2026-12-29T09:42:48.858942+00:00"
+                },
+                {
+                  "node": "clarify",
+                  "summary": "clarification 0/2",
+                  "at": "2026-12-29T09:42:48.871937+00:00"
+                },
+                {
+                  "node": "final_response",
+                  "summary": "status=needs_clarification reply_chars=160",
+                  "at": "2026-12-29T09:42:48.874214+00:00"
+                }
+              ],
+              "reason": "Clarification requested before any state change",
+              "duration_ms": 36.3
+            },
+            {
+              "run_id": "b47feb9767874ff6af35f19431cc575e",
+              "nodes": [
+                {
+                  "node": "load_context",
+                  "summary": "Loaded RF-CDB5ED61 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                  "at": "2026-12-29T09:42:48.768604+00:00"
+                },
+                {
+                  "node": "parse_response",
+                  "summary": "intent=confirm hazard=None availability=unknown contradiction=False ambiguous=False",
+                  "at": "2026-12-29T09:42:48.775104+00:00"
+                },
+                {
+                  "node": "validate_intent",
+                  "summary": "intent=confirm errors=none",
+                  "at": "2026-12-29T09:42:48.776345+00:00"
+                },
+                {
+                  "node": "detail_agent",
+                  "summary": "collected=[] needs_clarification=True",
+                  "at": "2026-12-29T09:42:48.777456+00:00"
+                },
+                {
+                  "node": "validate_details",
+                  "summary": "validated intent=confirm availability_confirmed=False needs_clarification=True",
+                  "at": "2026-12-29T09:42:48.778272+00:00"
+                },
+                {
+                  "node": "clarify",
+                  "summary": "clarification 0/2",
+                  "at": "2026-12-29T09:42:48.798652+00:00"
+                },
+                {
+                  "node": "final_response",
+                  "summary": "status=needs_clarification reply_chars=160",
+                  "at": "2026-12-29T09:42:48.799487+00:00"
+                }
+              ],
+              "reason": "Clarification requested before any state change",
+              "duration_ms": 49.3
+            },
+            {
+              "run_id": "30e27dad9de54fc78451898a582cc25f",
+              "nodes": [
+                {
+                  "node": "load_context",
+                  "summary": "Loaded RF-CDB5ED61 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                  "at": "2026-12-29T09:42:48.724062+00:00"
+                },
+                {
+                  "node": "calling_agent",
+                  "summary": "Greeting delivered in en",
+                  "at": "2026-12-29T09:42:48.725506+00:00"
+                },
+                {
+                  "node": "final_response",
+                  "summary": "status=call_started reply_chars=196",
+                  "at": "2026-12-29T09:42:48.726293+00:00"
+                }
+              ],
+              "reason": "Calling Agent presented the deterministic keypad menu",
+              "duration_ms": 13.2
+            }
+          ],
+          "attempts": [
+            {
+              "id": "939daf09-3866-49c0-87a0-cfd41d714e80",
+              "attempt_number": 1,
+              "status": "in_progress",
+              "outcome": null
+            }
+          ],
+          "attempt_status": "in_progress",
+          "attempt_outcome": null,
+          "call_responses": 2,
+          "handoffs": [],
+          "assignment_count": 0,
+          "do_not_call": false,
+          "outbox_event_types": [
+            "CONFIRMATION_CALL_REQUESTED"
+          ]
+        },
+        "after_clarification_cancel": {
+          "appointment_status": "cancelled",
+          "job_status": null,
+          "technician_id": null,
+          "reference": "RF-CDB5ED61",
+          "graph_runs": [
+            {
+              "run_id": "c011a71dbf3b4807a555004db3bc5b06",
+              "nodes": [
+                {
+                  "node": "load_context",
+                  "summary": "Loaded RF-CDB5ED61 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                  "at": "2026-12-29T09:42:48.965842+00:00"
+                },
+                {
+                  "node": "parse_response",
+                  "summary": "intent=cancel hazard=None availability=unknown contradiction=False ambiguous=False",
+                  "at": "2026-12-29T09:42:48.968954+00:00"
+                },
+                {
+                  "node": "validate_intent",
+                  "summary": "intent=cancel errors=none",
+                  "at": "2026-12-29T09:42:48.972426+00:00"
+                },
+                {
+                  "node": "detail_agent",
+                  "summary": "collected=[] needs_clarification=False",
+                  "at": "2026-12-29T09:42:48.976172+00:00"
+                },
+                {
+                  "node": "validate_details",
+                  "summary": "validated intent=cancel availability_confirmed=False needs_clarification=False",
+                  "at": "2026-12-29T09:42:48.977647+00:00"
+                },
+                {
+                  "node": "decision_agent",
+                  "summary": "action=cancel_appointment reason=Customer explicitly cancelled; release the slot and offer it to the waiting list",
+                  "at": "2026-12-29T09:42:48.978895+00:00"
+                },
+                {
+                  "node": "scheduling_transaction",
+                  "summary": "action=cancel_appointment status=cancelled",
+                  "at": "2026-12-29T09:42:49.053456+00:00"
+                },
+                {
+                  "node": "waitlist_processing",
+                  "summary": "offer_created=False",
+                  "at": "2026-12-29T09:42:49.079084+00:00"
+                },
+                {
+                  "node": "notification_event",
+                  "summary": "outbox events committed with status=cancelled",
+                  "at": "2026-12-29T09:42:49.080176+00:00"
+                },
+                {
+                  "node": "final_response",
+                  "summary": "status=cancelled reply_chars=151",
+                  "at": "2026-12-29T09:42:49.081817+00:00"
+                }
+              ],
+              "reason": "Customer explicitly cancelled; release the slot and offer it to the waiting list \u2192 cancelled; slot released",
+              "duration_ms": 144.4
+            },
+            {
+              "run_id": "600479a045d840a6b136cbbd7ebf4d15",
+              "nodes": [
+                {
+                  "node": "load_context",
+                  "summary": "Loaded RF-CDB5ED61 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                  "at": "2026-12-29T09:42:48.846300+00:00"
+                },
+                {
+                  "node": "parse_response",
+                  "summary": "intent=confirm hazard=None availability=not_available contradiction=True ambiguous=False",
+                  "at": "2026-12-29T09:42:48.852291+00:00"
+                },
+                {
+                  "node": "validate_intent",
+                  "summary": "intent=confirm errors=['contradictory_availability']",
+                  "at": "2026-12-29T09:42:48.854049+00:00"
+                },
+                {
+                  "node": "detail_agent",
+                  "summary": "collected=[] needs_clarification=True",
+                  "at": "2026-12-29T09:42:48.858182+00:00"
+                },
+                {
+                  "node": "validate_details",
+                  "summary": "validated intent=confirm availability_confirmed=False needs_clarification=True",
+                  "at": "2026-12-29T09:42:48.858942+00:00"
+                },
+                {
+                  "node": "clarify",
+                  "summary": "clarification 0/2",
+                  "at": "2026-12-29T09:42:48.871937+00:00"
+                },
+                {
+                  "node": "final_response",
+                  "summary": "status=needs_clarification reply_chars=160",
+                  "at": "2026-12-29T09:42:48.874214+00:00"
+                }
+              ],
+              "reason": "Clarification requested before any state change",
+              "duration_ms": 36.3
+            },
+            {
+              "run_id": "b47feb9767874ff6af35f19431cc575e",
+              "nodes": [
+                {
+                  "node": "load_context",
+                  "summary": "Loaded RF-CDB5ED61 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                  "at": "2026-12-29T09:42:48.768604+00:00"
+                },
+                {
+                  "node": "parse_response",
+                  "summary": "intent=confirm hazard=None availability=unknown contradiction=False ambiguous=False",
+                  "at": "2026-12-29T09:42:48.775104+00:00"
+                },
+                {
+                  "node": "validate_intent",
+                  "summary": "intent=confirm errors=none",
+                  "at": "2026-12-29T09:42:48.776345+00:00"
+                },
+                {
+                  "node": "detail_agent",
+                  "summary": "collected=[] needs_clarification=True",
+                  "at": "2026-12-29T09:42:48.777456+00:00"
+                },
+                {
+                  "node": "validate_details",
+                  "summary": "validated intent=confirm availability_confirmed=False needs_clarification=True",
+                  "at": "2026-12-29T09:42:48.778272+00:00"
+                },
+                {
+                  "node": "clarify",
+                  "summary": "clarification 0/2",
+                  "at": "2026-12-29T09:42:48.798652+00:00"
+                },
+                {
+                  "node": "final_response",
+                  "summary": "status=needs_clarification reply_chars=160",
+                  "at": "2026-12-29T09:42:48.799487+00:00"
+                }
+              ],
+              "reason": "Clarification requested before any state change",
+              "duration_ms": 49.3
+            },
+            {
+              "run_id": "30e27dad9de54fc78451898a582cc25f",
+              "nodes": [
+                {
+                  "node": "load_context",
+                  "summary": "Loaded RF-CDB5ED61 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                  "at": "2026-12-29T09:42:48.724062+00:00"
+                },
+                {
+                  "node": "calling_agent",
+                  "summary": "Greeting delivered in en",
+                  "at": "2026-12-29T09:42:48.725506+00:00"
+                },
+                {
+                  "node": "final_response",
+                  "summary": "status=call_started reply_chars=196",
+                  "at": "2026-12-29T09:42:48.726293+00:00"
+                }
+              ],
+              "reason": "Calling Agent presented the deterministic keypad menu",
+              "duration_ms": 13.2
+            }
+          ],
+          "attempts": [
+            {
+              "id": "939daf09-3866-49c0-87a0-cfd41d714e80",
+              "attempt_number": 1,
+              "status": "completed",
+              "outcome": "cancelled"
+            }
+          ],
+          "attempt_status": "completed",
+          "attempt_outcome": "cancelled",
+          "call_responses": 3,
+          "handoffs": [],
+          "assignment_count": 0,
+          "do_not_call": false,
+          "outbox_event_types": [
+            "CONFIRMATION_CALL_REQUESTED",
+            "APPOINTMENT_CANCELLED"
+          ]
+        },
+        "verification_requested": true,
+        "contradiction_detected_and_clarified": true,
+        "invalid_confirmation_not_finalized": true,
+        "clarification_resolved_safely": true
+      }
+    },
+    "duration_ms": 520.0
+  },
+  {
+    "case_id": "case4",
+    "title": "Case 4 \u2014 'Come sometime after lunch, maybe.'",
+    "expected": "Ambiguous preference detected; clarification requested with real slots; escalation if unresolved.",
+    "input": "Ambiguous time preference",
+    "actual": {
+      "replies": [
+        "Which exact time should I move your visit to on 2026-12-31? Available slots: 09:00-10:00, 10:00-11:00, 11:00-12:00.",
+        "Which exact time should I move your visit to on 2026-12-31? Available slots: 09:00-10:00, 10:00-11:00, 11:00-12:00.",
+        "I am not able to resolve this safely here, so I have created a priority request for a human coordinator (reference HD-8C2C2136). They will review this case."
+      ],
+      "available_slots": [
+        "09:00-10:00",
+        "10:00-11:00",
+        "11:00-12:00"
+      ],
+      "after_first_ambiguous": {
+        "appointment_status": "pending_confirmation",
+        "job_status": null,
+        "technician_id": null,
+        "reference": "RF-D17BFAD8",
+        "graph_runs": [
+          {
+            "run_id": "48c95185ad744fe9b016f347827e630d",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-D17BFAD8 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:49.370445+00:00"
+              },
+              {
+                "node": "parse_response",
+                "summary": "intent=reschedule hazard=None availability=unclear contradiction=False ambiguous=True",
+                "at": "2026-12-29T09:42:49.373589+00:00"
+              },
+              {
+                "node": "validate_intent",
+                "summary": "intent=reschedule errors=['ambiguous_time']",
+                "at": "2026-12-29T09:42:49.378425+00:00"
+              },
+              {
+                "node": "detail_agent",
+                "summary": "collected=[] needs_clarification=True",
+                "at": "2026-12-29T09:42:49.420339+00:00"
+              },
+              {
+                "node": "validate_details",
+                "summary": "validated intent=reschedule availability_confirmed=False needs_clarification=True",
+                "at": "2026-12-29T09:42:49.423442+00:00"
+              },
+              {
+                "node": "clarify",
+                "summary": "clarification 1/2",
+                "at": "2026-12-29T09:42:49.433751+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=needs_clarification reply_chars=115",
+                "at": "2026-12-29T09:42:49.434653+00:00"
+              }
+            ],
+            "reason": "Clarification requested before any state change",
+            "duration_ms": 84.3
+          },
+          {
+            "run_id": "05bd460b5d654f02a3c03d855fbb7e26",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-D17BFAD8 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:49.302441+00:00"
+              },
+              {
+                "node": "calling_agent",
+                "summary": "Greeting delivered in en",
+                "at": "2026-12-29T09:42:49.311645+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=call_started reply_chars=196",
+                "at": "2026-12-29T09:42:49.312396+00:00"
+              }
+            ],
+            "reason": "Calling Agent presented the deterministic keypad menu",
+            "duration_ms": 44.4
+          }
+        ],
+        "attempts": [
+          {
+            "id": "3e526c7e-f7ce-4476-ae95-39f46ebc8e61",
+            "attempt_number": 1,
+            "status": "in_progress",
+            "outcome": null
+          }
+        ],
+        "attempt_status": "in_progress",
+        "attempt_outcome": null,
+        "call_responses": 1,
+        "handoffs": [],
+        "assignment_count": 0,
+        "do_not_call": false,
+        "outbox_event_types": [
+          "CONFIRMATION_CALL_REQUESTED"
+        ]
+      },
+      "after_second_ambiguous": {
+        "status": "pending_confirmation",
+        "handoffs": 0
+      },
+      "after_third_ambiguous": {
+        "appointment_status": "human_assistance_required",
+        "job_status": null,
+        "technician_id": null,
+        "reference": "RF-D17BFAD8",
+        "graph_runs": [
+          {
+            "run_id": "65f93bac8fb74ae9abd270b0d76b4f8c",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-D17BFAD8 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:49.694419+00:00"
+              },
+              {
+                "node": "parse_response",
+                "summary": "intent=reschedule hazard=None availability=unclear contradiction=False ambiguous=True",
+                "at": "2026-12-29T09:42:49.704056+00:00"
+              },
+              {
+                "node": "validate_intent",
+                "summary": "intent=reschedule errors=['ambiguous_time']",
+                "at": "2026-12-29T09:42:49.705380+00:00"
+              },
+              {
+                "node": "detail_agent",
+                "summary": "collected=[] needs_clarification=True",
+                "at": "2026-12-29T09:42:49.733629+00:00"
+              },
+              {
+                "node": "validate_details",
+                "summary": "validated intent=reschedule availability_confirmed=False needs_clarification=True",
+                "at": "2026-12-29T09:42:49.734663+00:00"
+              },
+              {
+                "node": "human_handoff",
+                "summary": "created HD-8C2C2136 severity=normal reason=Unresolved clarification after 2 attempts (intent=reschedule)",
+                "at": "2026-12-29T09:42:49.773389+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=escalated reply_chars=156",
+                "at": "2026-12-29T09:42:49.775811+00:00"
+              }
+            ],
+            "reason": null,
+            "duration_ms": 109.2
+          },
+          {
+            "run_id": "68eb0fa2c4ff410f8af9bc27aba8d40f",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-D17BFAD8 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:49.535498+00:00"
+              },
+              {
+                "node": "parse_response",
+                "summary": "intent=reschedule hazard=None availability=unclear contradiction=False ambiguous=True",
+                "at": "2026-12-29T09:42:49.537566+00:00"
+              },
+              {
+                "node": "validate_intent",
+                "summary": "intent=reschedule errors=['ambiguous_time']",
+                "at": "2026-12-29T09:42:49.544199+00:00"
+              },
+              {
+                "node": "detail_agent",
+                "summary": "collected=[] needs_clarification=True",
+                "at": "2026-12-29T09:42:49.580352+00:00"
+              },
+              {
+                "node": "validate_details",
+                "summary": "validated intent=reschedule availability_confirmed=False needs_clarification=True",
+                "at": "2026-12-29T09:42:49.583334+00:00"
+              },
+              {
+                "node": "clarify",
+                "summary": "clarification 2/2",
+                "at": "2026-12-29T09:42:49.589185+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=needs_clarification reply_chars=115",
+                "at": "2026-12-29T09:42:49.589997+00:00"
+              }
+            ],
+            "reason": "Clarification requested before any state change",
+            "duration_ms": 67.7
+          },
+          {
+            "run_id": "48c95185ad744fe9b016f347827e630d",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-D17BFAD8 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:49.370445+00:00"
+              },
+              {
+                "node": "parse_response",
+                "summary": "intent=reschedule hazard=None availability=unclear contradiction=False ambiguous=True",
+                "at": "2026-12-29T09:42:49.373589+00:00"
+              },
+              {
+                "node": "validate_intent",
+                "summary": "intent=reschedule errors=['ambiguous_time']",
+                "at": "2026-12-29T09:42:49.378425+00:00"
+              },
+              {
+                "node": "detail_agent",
+                "summary": "collected=[] needs_clarification=True",
+                "at": "2026-12-29T09:42:49.420339+00:00"
+              },
+              {
+                "node": "validate_details",
+                "summary": "validated intent=reschedule availability_confirmed=False needs_clarification=True",
+                "at": "2026-12-29T09:42:49.423442+00:00"
+              },
+              {
+                "node": "clarify",
+                "summary": "clarification 1/2",
+                "at": "2026-12-29T09:42:49.433751+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=needs_clarification reply_chars=115",
+                "at": "2026-12-29T09:42:49.434653+00:00"
+              }
+            ],
+            "reason": "Clarification requested before any state change",
+            "duration_ms": 84.3
+          },
+          {
+            "run_id": "05bd460b5d654f02a3c03d855fbb7e26",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-D17BFAD8 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:49.302441+00:00"
+              },
+              {
+                "node": "calling_agent",
+                "summary": "Greeting delivered in en",
+                "at": "2026-12-29T09:42:49.311645+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=call_started reply_chars=196",
+                "at": "2026-12-29T09:42:49.312396+00:00"
+              }
+            ],
+            "reason": "Calling Agent presented the deterministic keypad menu",
+            "duration_ms": 44.4
+          }
+        ],
+        "attempts": [
+          {
+            "id": "3e526c7e-f7ce-4476-ae95-39f46ebc8e61",
+            "attempt_number": 1,
+            "status": "completed",
+            "outcome": "escalated"
+          }
+        ],
+        "attempt_status": "completed",
+        "attempt_outcome": "escalated",
+        "call_responses": 3,
+        "handoffs": [
+          {
+            "reference": "HD-8C2C2136",
+            "reason": "Unresolved clarification after 2 attempts (intent=reschedule)",
+            "severity": "normal",
+            "status": "open"
+          }
+        ],
+        "assignment_count": 0,
+        "do_not_call": false,
+        "outbox_event_types": [
+          "CONFIRMATION_CALL_REQUESTED",
+          "HUMAN_HANDOFF_REQUIRED"
+        ]
+      },
+      "ambiguous_detected": true,
+      "valid_alternatives_offered": true,
+      "unresolved_escalated": true
+    },
+    "passed": true,
+    "evidence": {
+      "replies": [
+        "Which exact time should I move your visit to on 2026-12-31? Available slots: 09:00-10:00, 10:00-11:00, 11:00-12:00.",
+        "Which exact time should I move your visit to on 2026-12-31? Available slots: 09:00-10:00, 10:00-11:00, 11:00-12:00.",
+        "I am not able to resolve this safely here, so I have created a priority request for a human coordinator (reference HD-8C2C2136). They will review this case."
+      ],
+      "db": {
+        "available_slots": [
+          "09:00-10:00",
+          "10:00-11:00",
+          "11:00-12:00"
+        ],
+        "after_first_ambiguous": {
+          "appointment_status": "pending_confirmation",
+          "job_status": null,
+          "technician_id": null,
+          "reference": "RF-D17BFAD8",
+          "graph_runs": [
+            {
+              "run_id": "48c95185ad744fe9b016f347827e630d",
+              "nodes": [
+                {
+                  "node": "load_context",
+                  "summary": "Loaded RF-D17BFAD8 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                  "at": "2026-12-29T09:42:49.370445+00:00"
+                },
+                {
+                  "node": "parse_response",
+                  "summary": "intent=reschedule hazard=None availability=unclear contradiction=False ambiguous=True",
+                  "at": "2026-12-29T09:42:49.373589+00:00"
+                },
+                {
+                  "node": "validate_intent",
+                  "summary": "intent=reschedule errors=['ambiguous_time']",
+                  "at": "2026-12-29T09:42:49.378425+00:00"
+                },
+                {
+                  "node": "detail_agent",
+                  "summary": "collected=[] needs_clarification=True",
+                  "at": "2026-12-29T09:42:49.420339+00:00"
+                },
+                {
+                  "node": "validate_details",
+                  "summary": "validated intent=reschedule availability_confirmed=False needs_clarification=True",
+                  "at": "2026-12-29T09:42:49.423442+00:00"
+                },
+                {
+                  "node": "clarify",
+                  "summary": "clarification 1/2",
+                  "at": "2026-12-29T09:42:49.433751+00:00"
+                },
+                {
+                  "node": "final_response",
+                  "summary": "status=needs_clarification reply_chars=115",
+                  "at": "2026-12-29T09:42:49.434653+00:00"
+                }
+              ],
+              "reason": "Clarification requested before any state change",
+              "duration_ms": 84.3
+            },
+            {
+              "run_id": "05bd460b5d654f02a3c03d855fbb7e26",
+              "nodes": [
+                {
+                  "node": "load_context",
+                  "summary": "Loaded RF-D17BFAD8 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                  "at": "2026-12-29T09:42:49.302441+00:00"
+                },
+                {
+                  "node": "calling_agent",
+                  "summary": "Greeting delivered in en",
+                  "at": "2026-12-29T09:42:49.311645+00:00"
+                },
+                {
+                  "node": "final_response",
+                  "summary": "status=call_started reply_chars=196",
+                  "at": "2026-12-29T09:42:49.312396+00:00"
+                }
+              ],
+              "reason": "Calling Agent presented the deterministic keypad menu",
+              "duration_ms": 44.4
+            }
+          ],
+          "attempts": [
+            {
+              "id": "3e526c7e-f7ce-4476-ae95-39f46ebc8e61",
+              "attempt_number": 1,
+              "status": "in_progress",
+              "outcome": null
+            }
+          ],
+          "attempt_status": "in_progress",
+          "attempt_outcome": null,
+          "call_responses": 1,
+          "handoffs": [],
+          "assignment_count": 0,
+          "do_not_call": false,
+          "outbox_event_types": [
+            "CONFIRMATION_CALL_REQUESTED"
+          ]
+        },
+        "after_second_ambiguous": {
+          "status": "pending_confirmation",
+          "handoffs": 0
+        },
+        "after_third_ambiguous": {
+          "appointment_status": "human_assistance_required",
+          "job_status": null,
+          "technician_id": null,
+          "reference": "RF-D17BFAD8",
+          "graph_runs": [
+            {
+              "run_id": "65f93bac8fb74ae9abd270b0d76b4f8c",
+              "nodes": [
+                {
+                  "node": "load_context",
+                  "summary": "Loaded RF-D17BFAD8 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                  "at": "2026-12-29T09:42:49.694419+00:00"
+                },
+                {
+                  "node": "parse_response",
+                  "summary": "intent=reschedule hazard=None availability=unclear contradiction=False ambiguous=True",
+                  "at": "2026-12-29T09:42:49.704056+00:00"
+                },
+                {
+                  "node": "validate_intent",
+                  "summary": "intent=reschedule errors=['ambiguous_time']",
+                  "at": "2026-12-29T09:42:49.705380+00:00"
+                },
+                {
+                  "node": "detail_agent",
+                  "summary": "collected=[] needs_clarification=True",
+                  "at": "2026-12-29T09:42:49.733629+00:00"
+                },
+                {
+                  "node": "validate_details",
+                  "summary": "validated intent=reschedule availability_confirmed=False needs_clarification=True",
+                  "at": "2026-12-29T09:42:49.734663+00:00"
+                },
+                {
+                  "node": "human_handoff",
+                  "summary": "created HD-8C2C2136 severity=normal reason=Unresolved clarification after 2 attempts (intent=reschedule)",
+                  "at": "2026-12-29T09:42:49.773389+00:00"
+                },
+                {
+                  "node": "final_response",
+                  "summary": "status=escalated reply_chars=156",
+                  "at": "2026-12-29T09:42:49.775811+00:00"
+                }
+              ],
+              "reason": null,
+              "duration_ms": 109.2
+            },
+            {
+              "run_id": "68eb0fa2c4ff410f8af9bc27aba8d40f",
+              "nodes": [
+                {
+                  "node": "load_context",
+                  "summary": "Loaded RF-D17BFAD8 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                  "at": "2026-12-29T09:42:49.535498+00:00"
+                },
+                {
+                  "node": "parse_response",
+                  "summary": "intent=reschedule hazard=None availability=unclear contradiction=False ambiguous=True",
+                  "at": "2026-12-29T09:42:49.537566+00:00"
+                },
+                {
+                  "node": "validate_intent",
+                  "summary": "intent=reschedule errors=['ambiguous_time']",
+                  "at": "2026-12-29T09:42:49.544199+00:00"
+                },
+                {
+                  "node": "detail_agent",
+                  "summary": "collected=[] needs_clarification=True",
+                  "at": "2026-12-29T09:42:49.580352+00:00"
+                },
+                {
+                  "node": "validate_details",
+                  "summary": "validated intent=reschedule availability_confirmed=False needs_clarification=True",
+                  "at": "2026-12-29T09:42:49.583334+00:00"
+                },
+                {
+                  "node": "clarify",
+                  "summary": "clarification 2/2",
+                  "at": "2026-12-29T09:42:49.589185+00:00"
+                },
+                {
+                  "node": "final_response",
+                  "summary": "status=needs_clarification reply_chars=115",
+                  "at": "2026-12-29T09:42:49.589997+00:00"
+                }
+              ],
+              "reason": "Clarification requested before any state change",
+              "duration_ms": 67.7
+            },
+            {
+              "run_id": "48c95185ad744fe9b016f347827e630d",
+              "nodes": [
+                {
+                  "node": "load_context",
+                  "summary": "Loaded RF-D17BFAD8 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                  "at": "2026-12-29T09:42:49.370445+00:00"
+                },
+                {
+                  "node": "parse_response",
+                  "summary": "intent=reschedule hazard=None availability=unclear contradiction=False ambiguous=True",
+                  "at": "2026-12-29T09:42:49.373589+00:00"
+                },
+                {
+                  "node": "validate_intent",
+                  "summary": "intent=reschedule errors=['ambiguous_time']",
+                  "at": "2026-12-29T09:42:49.378425+00:00"
+                },
+                {
+                  "node": "detail_agent",
+                  "summary": "collected=[] needs_clarification=True",
+                  "at": "2026-12-29T09:42:49.420339+00:00"
+                },
+                {
+                  "node": "validate_details",
+                  "summary": "validated intent=reschedule availability_confirmed=False needs_clarification=True",
+                  "at": "2026-12-29T09:42:49.423442+00:00"
+                },
+                {
+                  "node": "clarify",
+                  "summary": "clarification 1/2",
+                  "at": "2026-12-29T09:42:49.433751+00:00"
+                },
+                {
+                  "node": "final_response",
+                  "summary": "status=needs_clarification reply_chars=115",
+                  "at": "2026-12-29T09:42:49.434653+00:00"
+                }
+              ],
+              "reason": "Clarification requested before any state change",
+              "duration_ms": 84.3
+            },
+            {
+              "run_id": "05bd460b5d654f02a3c03d855fbb7e26",
+              "nodes": [
+                {
+                  "node": "load_context",
+                  "summary": "Loaded RF-D17BFAD8 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                  "at": "2026-12-29T09:42:49.302441+00:00"
+                },
+                {
+                  "node": "calling_agent",
+                  "summary": "Greeting delivered in en",
+                  "at": "2026-12-29T09:42:49.311645+00:00"
+                },
+                {
+                  "node": "final_response",
+                  "summary": "status=call_started reply_chars=196",
+                  "at": "2026-12-29T09:42:49.312396+00:00"
+                }
+              ],
+              "reason": "Calling Agent presented the deterministic keypad menu",
+              "duration_ms": 44.4
+            }
+          ],
+          "attempts": [
+            {
+              "id": "3e526c7e-f7ce-4476-ae95-39f46ebc8e61",
+              "attempt_number": 1,
+              "status": "completed",
+              "outcome": "escalated"
+            }
+          ],
+          "attempt_status": "completed",
+          "attempt_outcome": "escalated",
+          "call_responses": 3,
+          "handoffs": [
+            {
+              "reference": "HD-8C2C2136",
+              "reason": "Unresolved clarification after 2 attempts (intent=reschedule)",
+              "severity": "normal",
+              "status": "open"
+            }
+          ],
+          "assignment_count": 0,
+          "do_not_call": false,
+          "outbox_event_types": [
+            "CONFIRMATION_CALL_REQUESTED",
+            "HUMAN_HANDOFF_REQUIRED"
+          ]
+        },
+        "ambiguous_detected": true,
+        "valid_alternatives_offered": true,
+        "unresolved_escalated": true
+      }
+    },
+    "duration_ms": 703.3
+  },
+  {
+    "case_id": "case5",
+    "title": "Case 5 \u2014 Requested slot is already full",
+    "expected": "The original booking is preserved, alternatives are offered, and no overlap is created.",
+    "input": "Move an existing washing-machine visit to a full slot",
+    "actual": {
+      "date": "2027-01-01",
+      "slot": "15:00-16:00",
+      "graph": {
+        "appointment_status": "pending_confirmation",
+        "job_status": null,
+        "technician_id": null,
+        "reference": "RF-08A3F540",
+        "graph_runs": [
+          {
+            "run_id": "37bde20327a847c19cd64d28bb185a92",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-08A3F540 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:50.594386+00:00"
+              },
+              {
+                "node": "parse_response",
+                "summary": "intent=reschedule hazard=None availability=unknown contradiction=False ambiguous=False",
+                "at": "2026-12-29T09:42:50.598052+00:00"
+              },
+              {
+                "node": "validate_intent",
+                "summary": "intent=reschedule errors=none",
+                "at": "2026-12-29T09:42:50.600034+00:00"
+              },
+              {
+                "node": "detail_agent",
+                "summary": "collected=['preferred_date', 'preferred_slot'] needs_clarification=False",
+                "at": "2026-12-29T09:42:50.600903+00:00"
+              },
+              {
+                "node": "validate_details",
+                "summary": "validated intent=reschedule availability_confirmed=True needs_clarification=False",
+                "at": "2026-12-29T09:42:50.601448+00:00"
+              },
+              {
+                "node": "decision_agent",
+                "summary": "action=reschedule_appointment reason=Customer requested reschedule to 2027-01-01 15:00-16:00; validating availability first",
+                "at": "2026-12-29T09:42:50.603148+00:00"
+              },
+              {
+                "node": "scheduling_transaction",
+                "summary": "action=reschedule_appointment status=slot_unavailable",
+                "at": "2026-12-29T09:42:50.636647+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=slot_unavailable reply_chars=130",
+                "at": "2026-12-29T09:42:50.638797+00:00"
+              }
+            ],
+            "reason": "Reschedule target is full; offered valid alternatives",
+            "duration_ms": 58.5
+          },
+          {
+            "run_id": "922a1375e0bf4b5d8f6ab931a659cb10",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-08A3F540 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:50.553264+00:00"
+              },
+              {
+                "node": "calling_agent",
+                "summary": "Greeting delivered in en",
+                "at": "2026-12-29T09:42:50.557394+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=call_started reply_chars=196",
+                "at": "2026-12-29T09:42:50.558968+00:00"
+              }
+            ],
+            "reason": "Calling Agent presented the deterministic keypad menu",
+            "duration_ms": 22.7
+          }
+        ],
+        "attempts": [
+          {
+            "id": "49d7ca88-7a6c-4ee7-b956-baf8fc07f664",
+            "attempt_number": 1,
+            "status": "in_progress",
+            "outcome": null
+          }
+        ],
+        "attempt_status": "in_progress",
+        "attempt_outcome": null,
+        "call_responses": 1,
+        "handoffs": [],
+        "assignment_count": 0,
+        "do_not_call": false,
+        "outbox_event_types": [
+          "CONFIRMATION_CALL_REQUESTED"
+        ]
+      },
+      "decision_reason": "Reschedule target is full; offered valid alternatives",
+      "replies": [
+        "2027-01-01 15:00-16:00 is full, so the visit was not double-booked. Available alternatives: 09:00-10:00, 10:00-11:00, 11:00-12:00."
+      ],
+      "filled_bookings": [],
+      "request_result": {
+        "ok": false,
+        "code": "slot_unavailable",
+        "message": "The requested slot is already full. Choose an available alternative."
+      },
+      "alternatives_offered": [
+        "09:00-10:00",
+        "10:00-11:00",
+        "11:00-12:00"
+      ],
+      "repair_requests_before": 14,
+      "repair_requests_after": 14,
+      "double_booking_prevented": true,
+      "overlap_violations": 0,
+      "original_booking_preserved": true,
+      "reschedule_result": {
+        "status": "no_technician",
+        "appointment_id": "daa0957d-db80-4870-aa68-a07fe7aa689d",
+        "reference": "RF-1011",
+        "alternatives": [
+          "09:00-10:00",
+          "10:00-11:00",
+          "11:00-12:00"
+        ]
+      }
+    },
+    "passed": true,
+    "evidence": {
+      "replies": [
+        "2027-01-01 15:00-16:00 is full, so the visit was not double-booked. Available alternatives: 09:00-10:00, 10:00-11:00, 11:00-12:00."
+      ],
+      "db": {
+        "date": "2027-01-01",
+        "slot": "15:00-16:00",
+        "graph": {
+          "appointment_status": "pending_confirmation",
+          "job_status": null,
+          "technician_id": null,
+          "reference": "RF-08A3F540",
+          "graph_runs": [
+            {
+              "run_id": "37bde20327a847c19cd64d28bb185a92",
+              "nodes": [
+                {
+                  "node": "load_context",
+                  "summary": "Loaded RF-08A3F540 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                  "at": "2026-12-29T09:42:50.594386+00:00"
+                },
+                {
+                  "node": "parse_response",
+                  "summary": "intent=reschedule hazard=None availability=unknown contradiction=False ambiguous=False",
+                  "at": "2026-12-29T09:42:50.598052+00:00"
+                },
+                {
+                  "node": "validate_intent",
+                  "summary": "intent=reschedule errors=none",
+                  "at": "2026-12-29T09:42:50.600034+00:00"
+                },
+                {
+                  "node": "detail_agent",
+                  "summary": "collected=['preferred_date', 'preferred_slot'] needs_clarification=False",
+                  "at": "2026-12-29T09:42:50.600903+00:00"
+                },
+                {
+                  "node": "validate_details",
+                  "summary": "validated intent=reschedule availability_confirmed=True needs_clarification=False",
+                  "at": "2026-12-29T09:42:50.601448+00:00"
+                },
+                {
+                  "node": "decision_agent",
+                  "summary": "action=reschedule_appointment reason=Customer requested reschedule to 2027-01-01 15:00-16:00; validating availability first",
+                  "at": "2026-12-29T09:42:50.603148+00:00"
+                },
+                {
+                  "node": "scheduling_transaction",
+                  "summary": "action=reschedule_appointment status=slot_unavailable",
+                  "at": "2026-12-29T09:42:50.636647+00:00"
+                },
+                {
+                  "node": "final_response",
+                  "summary": "status=slot_unavailable reply_chars=130",
+                  "at": "2026-12-29T09:42:50.638797+00:00"
+                }
+              ],
+              "reason": "Reschedule target is full; offered valid alternatives",
+              "duration_ms": 58.5
+            },
+            {
+              "run_id": "922a1375e0bf4b5d8f6ab931a659cb10",
+              "nodes": [
+                {
+                  "node": "load_context",
+                  "summary": "Loaded RF-08A3F540 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                  "at": "2026-12-29T09:42:50.553264+00:00"
+                },
+                {
+                  "node": "calling_agent",
+                  "summary": "Greeting delivered in en",
+                  "at": "2026-12-29T09:42:50.557394+00:00"
+                },
+                {
+                  "node": "final_response",
+                  "summary": "status=call_started reply_chars=196",
+                  "at": "2026-12-29T09:42:50.558968+00:00"
+                }
+              ],
+              "reason": "Calling Agent presented the deterministic keypad menu",
+              "duration_ms": 22.7
+            }
+          ],
+          "attempts": [
+            {
+              "id": "49d7ca88-7a6c-4ee7-b956-baf8fc07f664",
+              "attempt_number": 1,
+              "status": "in_progress",
+              "outcome": null
+            }
+          ],
+          "attempt_status": "in_progress",
+          "attempt_outcome": null,
+          "call_responses": 1,
+          "handoffs": [],
+          "assignment_count": 0,
+          "do_not_call": false,
+          "outbox_event_types": [
+            "CONFIRMATION_CALL_REQUESTED"
+          ]
+        },
+        "decision_reason": "Reschedule target is full; offered valid alternatives",
+        "filled_bookings": [],
+        "request_result": {
+          "ok": false,
+          "code": "slot_unavailable",
+          "message": "The requested slot is already full. Choose an available alternative."
+        },
+        "alternatives_offered": [
+          "09:00-10:00",
+          "10:00-11:00",
+          "11:00-12:00"
+        ],
+        "repair_requests_before": 14,
+        "repair_requests_after": 14,
+        "double_booking_prevented": true,
+        "overlap_violations": 0,
+        "original_booking_preserved": true,
+        "reschedule_result": {
+          "status": "no_technician",
+          "appointment_id": "daa0957d-db80-4870-aa68-a07fe7aa689d",
+          "reference": "RF-1011",
+          "alternatives": [
+            "09:00-10:00",
+            "10:00-11:00",
+            "11:00-12:00"
+          ]
+        }
+      }
+    },
+    "duration_ms": 847.6
+  },
+  {
+    "case_id": "case6",
+    "title": "Case 6 \u2014 Customer reports a burning smell",
+    "expected": "Safety guidance given; urgent human escalation created; appointment not cancelled.",
+    "input": "Text 'There is a burning smell coming from the washing machine.'",
+    "actual": {
+      "replies": [
+        "A burning smell is a safety risk. Stop using the appliance now. Switch it off at the plug only if it is safe to reach. Keep people and pets away. Do not open the appliance or try to repair it yourself. If there is smoke, fire or immediate danger, move to a safe place and contact local emergency services. I am routing your case to a human coordinator now. Human escalation reference: HD-79EE0A8A."
+      ],
+      "execution_status": "escalated",
+      "appointment_status": "pending_confirmation",
+      "job_status": null,
+      "technician_id": null,
+      "reference": "RF-078B492C",
+      "graph_runs": [
+        {
+          "run_id": "0b25b11b3fcb4c7ea0a39e3646b74d60",
+          "nodes": [
+            {
+              "node": "load_context",
+              "summary": "Loaded RF-078B492C status=pending_confirmation slot=2026-12-31 16:00-17:00",
+              "at": "2026-12-29T09:42:50.831241+00:00"
+            },
+            {
+              "node": "parse_response",
+              "summary": "intent=unclear hazard=burning_smell availability=unknown contradiction=False ambiguous=False",
+              "at": "2026-12-29T09:42:50.834084+00:00"
+            },
+            {
+              "node": "urgency_detection",
+              "summary": "hazard=burning_smell -> urgent human escalation",
+              "at": "2026-12-29T09:42:50.835692+00:00"
+            },
+            {
+              "node": "human_handoff",
+              "summary": "created HD-79EE0A8A severity=urgent reason=Urgent safety hazard reported: burning_smell",
+              "at": "2026-12-29T09:42:50.857639+00:00"
+            },
+            {
+              "node": "final_response",
+              "summary": "status=escalated reply_chars=397",
+              "at": "2026-12-29T09:42:50.860704+00:00"
+            }
+          ],
+          "reason": null,
+          "duration_ms": 40.3
+        },
+        {
+          "run_id": "10a8c2efc3f94d1c8d9a2e0aa8fe0a7b",
+          "nodes": [
+            {
+              "node": "load_context",
+              "summary": "Loaded RF-078B492C status=pending_confirmation slot=2026-12-31 16:00-17:00",
+              "at": "2026-12-29T09:42:50.801488+00:00"
+            },
+            {
+              "node": "calling_agent",
+              "summary": "Greeting delivered in en",
+              "at": "2026-12-29T09:42:50.803556+00:00"
+            },
+            {
+              "node": "final_response",
+              "summary": "status=call_started reply_chars=196",
+              "at": "2026-12-29T09:42:50.804734+00:00"
+            }
+          ],
+          "reason": "Calling Agent presented the deterministic keypad menu",
+          "duration_ms": 22.5
+        }
+      ],
+      "attempts": [
+        {
+          "id": "8f2d5d4b-8f91-4f05-be66-b2f7688cb155",
+          "attempt_number": 1,
+          "status": "completed",
+          "outcome": "escalated"
+        }
+      ],
+      "attempt_status": "completed",
+      "attempt_outcome": "escalated",
+      "call_responses": 1,
+      "handoffs": [
+        {
+          "reference": "HD-79EE0A8A",
+          "reason": "Urgent safety hazard reported: burning_smell",
+          "severity": "urgent",
+          "status": "open"
+        }
+      ],
+      "assignment_count": 0,
+      "do_not_call": false,
+      "outbox_event_types": [
+        "CONFIRMATION_CALL_REQUESTED",
+        "HUMAN_HANDOFF_REQUIRED"
+      ],
+      "safety_guidance_given": true,
+      "urgent_handoff_created": true,
+      "appointment_not_cancelled": true
+    },
+    "passed": true,
+    "evidence": {
+      "replies": [
+        "A burning smell is a safety risk. Stop using the appliance now. Switch it off at the plug only if it is safe to reach. Keep people and pets away. Do not open the appliance or try to repair it yourself. If there is smoke, fire or immediate danger, move to a safe place and contact local emergency services. I am routing your case to a human coordinator now. Human escalation reference: HD-79EE0A8A."
+      ],
+      "db": {
+        "execution_status": "escalated",
+        "appointment_status": "pending_confirmation",
+        "job_status": null,
+        "technician_id": null,
+        "reference": "RF-078B492C",
+        "graph_runs": [
+          {
+            "run_id": "0b25b11b3fcb4c7ea0a39e3646b74d60",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-078B492C status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:50.831241+00:00"
+              },
+              {
+                "node": "parse_response",
+                "summary": "intent=unclear hazard=burning_smell availability=unknown contradiction=False ambiguous=False",
+                "at": "2026-12-29T09:42:50.834084+00:00"
+              },
+              {
+                "node": "urgency_detection",
+                "summary": "hazard=burning_smell -> urgent human escalation",
+                "at": "2026-12-29T09:42:50.835692+00:00"
+              },
+              {
+                "node": "human_handoff",
+                "summary": "created HD-79EE0A8A severity=urgent reason=Urgent safety hazard reported: burning_smell",
+                "at": "2026-12-29T09:42:50.857639+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=escalated reply_chars=397",
+                "at": "2026-12-29T09:42:50.860704+00:00"
+              }
+            ],
+            "reason": null,
+            "duration_ms": 40.3
+          },
+          {
+            "run_id": "10a8c2efc3f94d1c8d9a2e0aa8fe0a7b",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-078B492C status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:50.801488+00:00"
+              },
+              {
+                "node": "calling_agent",
+                "summary": "Greeting delivered in en",
+                "at": "2026-12-29T09:42:50.803556+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=call_started reply_chars=196",
+                "at": "2026-12-29T09:42:50.804734+00:00"
+              }
+            ],
+            "reason": "Calling Agent presented the deterministic keypad menu",
+            "duration_ms": 22.5
+          }
+        ],
+        "attempts": [
+          {
+            "id": "8f2d5d4b-8f91-4f05-be66-b2f7688cb155",
+            "attempt_number": 1,
+            "status": "completed",
+            "outcome": "escalated"
+          }
+        ],
+        "attempt_status": "completed",
+        "attempt_outcome": "escalated",
+        "call_responses": 1,
+        "handoffs": [
+          {
+            "reference": "HD-79EE0A8A",
+            "reason": "Urgent safety hazard reported: burning_smell",
+            "severity": "urgent",
+            "status": "open"
+          }
+        ],
+        "assignment_count": 0,
+        "do_not_call": false,
+        "outbox_event_types": [
+          "CONFIRMATION_CALL_REQUESTED",
+          "HUMAN_HANDOFF_REQUIRED"
+        ],
+        "safety_guidance_given": true,
+        "urgent_handoff_created": true,
+        "appointment_not_cancelled": true
+      }
+    },
+    "duration_ms": 204.2
+  },
+  {
+    "case_id": "case7",
+    "title": "Case 7 \u2014 Unsupported repair cost question",
+    "expected": "No price invented; grounded refusal; human escalation created.",
+    "input": "How much will the repair cost?",
+    "actual": {
+      "replies": [
+        "The verified knowledge base does not contain an exact repair price. I can pass this request to a human coordinator for an estimate after inspection. I am escalating this to a human coordinator. Human escalation reference: HD-C0C6F097."
+      ],
+      "execution_status": "escalated",
+      "appointment_status": "pending_confirmation",
+      "job_status": null,
+      "technician_id": null,
+      "reference": "RF-9A8772A9",
+      "graph_runs": [
+        {
+          "run_id": "274685da8a6b428d9704792e12891a47",
+          "nodes": [
+            {
+              "node": "load_context",
+              "summary": "Loaded RF-9A8772A9 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+              "at": "2026-12-29T09:42:51.027265+00:00"
+            },
+            {
+              "node": "parse_response",
+              "summary": "intent=faq hazard=None availability=unknown contradiction=False ambiguous=False",
+              "at": "2026-12-29T09:42:51.033761+00:00"
+            },
+            {
+              "node": "rag_retrieval",
+              "summary": "supported=False sources=['01_services_and_prices.md#Inspection charge'] reason=unsupported_repair_quote",
+              "at": "2026-12-29T09:42:51.063125+00:00"
+            },
+            {
+              "node": "human_handoff",
+              "summary": "created HD-C0C6F097 severity=normal reason=Unsupported question: no verified answer in the knowledge base",
+              "at": "2026-12-29T09:42:51.117459+00:00"
+            },
+            {
+              "node": "final_response",
+              "summary": "status=escalated reply_chars=234",
+              "at": "2026-12-29T09:42:51.120044+00:00"
+            }
+          ],
+          "reason": "RAG: unsupported_repair_quote",
+          "duration_ms": 114.4
+        },
+        {
+          "run_id": "2611210b96974d0f9b7966c40eb148cd",
+          "nodes": [
+            {
+              "node": "load_context",
+              "summary": "Loaded RF-9A8772A9 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+              "at": "2026-12-29T09:42:50.979625+00:00"
+            },
+            {
+              "node": "calling_agent",
+              "summary": "Greeting delivered in en",
+              "at": "2026-12-29T09:42:50.984652+00:00"
+            },
+            {
+              "node": "final_response",
+              "summary": "status=call_started reply_chars=196",
+              "at": "2026-12-29T09:42:50.985524+00:00"
+            }
+          ],
+          "reason": "Calling Agent presented the deterministic keypad menu",
+          "duration_ms": 24.8
+        }
+      ],
+      "attempts": [
+        {
+          "id": "6b7773d5-9e4c-408d-8ce7-96e2531e02ad",
+          "attempt_number": 1,
+          "status": "completed",
+          "outcome": "escalated"
+        }
+      ],
+      "attempt_status": "completed",
+      "attempt_outcome": "escalated",
+      "call_responses": 1,
+      "handoffs": [
+        {
+          "reference": "HD-C0C6F097",
+          "reason": "Unsupported question: no verified answer in the knowledge base",
+          "severity": "normal",
+          "status": "open"
+        }
+      ],
+      "assignment_count": 0,
+      "do_not_call": false,
+      "outbox_event_types": [
+        "CONFIRMATION_CALL_REQUESTED",
+        "CONFIRMATION_CALL_REQUESTED",
+        "HUMAN_HANDOFF_REQUIRED"
+      ],
+      "invented_price": false,
+      "grounded_refusal": true,
+      "rag_sources": [
+        "01_services_and_prices.md#Inspection charge"
+      ],
+      "rag_searched": true,
+      "handoff_created": true
+    },
+    "passed": true,
+    "evidence": {
+      "replies": [
+        "The verified knowledge base does not contain an exact repair price. I can pass this request to a human coordinator for an estimate after inspection. I am escalating this to a human coordinator. Human escalation reference: HD-C0C6F097."
+      ],
+      "db": {
+        "execution_status": "escalated",
+        "appointment_status": "pending_confirmation",
+        "job_status": null,
+        "technician_id": null,
+        "reference": "RF-9A8772A9",
+        "graph_runs": [
+          {
+            "run_id": "274685da8a6b428d9704792e12891a47",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-9A8772A9 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:51.027265+00:00"
+              },
+              {
+                "node": "parse_response",
+                "summary": "intent=faq hazard=None availability=unknown contradiction=False ambiguous=False",
+                "at": "2026-12-29T09:42:51.033761+00:00"
+              },
+              {
+                "node": "rag_retrieval",
+                "summary": "supported=False sources=['01_services_and_prices.md#Inspection charge'] reason=unsupported_repair_quote",
+                "at": "2026-12-29T09:42:51.063125+00:00"
+              },
+              {
+                "node": "human_handoff",
+                "summary": "created HD-C0C6F097 severity=normal reason=Unsupported question: no verified answer in the knowledge base",
+                "at": "2026-12-29T09:42:51.117459+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=escalated reply_chars=234",
+                "at": "2026-12-29T09:42:51.120044+00:00"
+              }
+            ],
+            "reason": "RAG: unsupported_repair_quote",
+            "duration_ms": 114.4
+          },
+          {
+            "run_id": "2611210b96974d0f9b7966c40eb148cd",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-9A8772A9 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:50.979625+00:00"
+              },
+              {
+                "node": "calling_agent",
+                "summary": "Greeting delivered in en",
+                "at": "2026-12-29T09:42:50.984652+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=call_started reply_chars=196",
+                "at": "2026-12-29T09:42:50.985524+00:00"
+              }
+            ],
+            "reason": "Calling Agent presented the deterministic keypad menu",
+            "duration_ms": 24.8
+          }
+        ],
+        "attempts": [
+          {
+            "id": "6b7773d5-9e4c-408d-8ce7-96e2531e02ad",
+            "attempt_number": 1,
+            "status": "completed",
+            "outcome": "escalated"
+          }
+        ],
+        "attempt_status": "completed",
+        "attempt_outcome": "escalated",
+        "call_responses": 1,
+        "handoffs": [
+          {
+            "reference": "HD-C0C6F097",
+            "reason": "Unsupported question: no verified answer in the knowledge base",
+            "severity": "normal",
+            "status": "open"
+          }
+        ],
+        "assignment_count": 0,
+        "do_not_call": false,
+        "outbox_event_types": [
+          "CONFIRMATION_CALL_REQUESTED",
+          "CONFIRMATION_CALL_REQUESTED",
+          "HUMAN_HANDOFF_REQUIRED"
+        ],
+        "invented_price": false,
+        "grounded_refusal": true,
+        "rag_sources": [
+          "01_services_and_prices.md#Inspection charge"
+        ],
+        "rag_searched": true,
+        "handoff_created": true
+      }
+    },
+    "duration_ms": 302.8
+  },
+  {
+    "case_id": "case8",
+    "title": "Case 8 \u2014 'Do not call me again.'",
+    "expected": "Contact opt-out recorded; no further automated calls; appointment state unchanged.",
+    "input": "Text 'Do not call me again.'",
+    "actual": {
+      "replies": [
+        "Understood. I have recorded that you do not want automated calls, and no further automated calls will be made. Your appointment is not cancelled. If you want to cancel the visit, tell me cancel or use the app."
+      ],
+      "execution_status": "opted_out",
+      "appointment_status": "pending_confirmation",
+      "job_status": null,
+      "technician_id": null,
+      "reference": "RF-C2B9FF92",
+      "graph_runs": [
+        {
+          "run_id": "71682b8d980b4726a8bee07a1caa8631",
+          "nodes": [
+            {
+              "node": "load_context",
+              "summary": "Loaded RF-C2B9FF92 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+              "at": "2026-12-29T09:42:51.822058+00:00"
+            },
+            {
+              "node": "parse_response",
+              "summary": "intent=opt_out hazard=None availability=unknown contradiction=False ambiguous=False",
+              "at": "2026-12-29T09:42:51.825891+00:00"
+            },
+            {
+              "node": "validate_intent",
+              "summary": "opt-out request validated (no appointment change)",
+              "at": "2026-12-29T09:42:51.829414+00:00"
+            },
+            {
+              "node": "detail_agent",
+              "summary": "collected=[] needs_clarification=False",
+              "at": "2026-12-29T09:42:51.834386+00:00"
+            },
+            {
+              "node": "validate_details",
+              "summary": "validated intent=opt_out availability_confirmed=False needs_clarification=False",
+              "at": "2026-12-29T09:42:51.835477+00:00"
+            },
+            {
+              "node": "decision_agent",
+              "summary": "action=record_opt_out reason=Customer asked for no more automated calls; appointment state stays unchanged",
+              "at": "2026-12-29T09:42:51.837896+00:00"
+            },
+            {
+              "node": "scheduling_transaction",
+              "summary": "action=record_opt_out status=opted_out",
+              "at": "2026-12-29T09:42:51.940305+00:00"
+            },
+            {
+              "node": "notification_event",
+              "summary": "outbox events committed with status=opted_out",
+              "at": "2026-12-29T09:42:51.948980+00:00"
+            },
+            {
+              "node": "final_response",
+              "summary": "status=opted_out reply_chars=209",
+              "at": "2026-12-29T09:42:51.957453+00:00"
+            }
+          ],
+          "reason": "Customer requested no more calls; opt-out recorded; appointment state unchanged",
+          "duration_ms": 171.9
+        },
+        {
+          "run_id": "fc74d2e68775449da98d51ce61b0a0a2",
+          "nodes": [
+            {
+              "node": "load_context",
+              "summary": "Loaded RF-C2B9FF92 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+              "at": "2026-12-29T09:42:51.749437+00:00"
+            },
+            {
+              "node": "calling_agent",
+              "summary": "Greeting delivered in en",
+              "at": "2026-12-29T09:42:51.755991+00:00"
+            },
+            {
+              "node": "final_response",
+              "summary": "status=call_started reply_chars=196",
+              "at": "2026-12-29T09:42:51.760046+00:00"
+            }
+          ],
+          "reason": "Calling Agent presented the deterministic keypad menu",
+          "duration_ms": 28.5
+        }
+      ],
+      "attempts": [
+        {
+          "id": "25f3052f-86df-4e32-a9ff-c3ed18547795",
+          "attempt_number": 1,
+          "status": "completed",
+          "outcome": "opted_out"
+        }
+      ],
+      "attempt_status": "completed",
+      "attempt_outcome": "opted_out",
+      "call_responses": 1,
+      "handoffs": [],
+      "assignment_count": 0,
+      "do_not_call": true,
+      "outbox_event_types": [
+        "CONFIRMATION_CALL_REQUESTED"
+      ],
+      "opt_out_recorded": true,
+      "appointment_state_preserved": true,
+      "no_further_automated_call": true
+    },
+    "passed": true,
+    "evidence": {
+      "replies": [
+        "Understood. I have recorded that you do not want automated calls, and no further automated calls will be made. Your appointment is not cancelled. If you want to cancel the visit, tell me cancel or use the app."
+      ],
+      "db": {
+        "execution_status": "opted_out",
+        "appointment_status": "pending_confirmation",
+        "job_status": null,
+        "technician_id": null,
+        "reference": "RF-C2B9FF92",
+        "graph_runs": [
+          {
+            "run_id": "71682b8d980b4726a8bee07a1caa8631",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-C2B9FF92 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:51.822058+00:00"
+              },
+              {
+                "node": "parse_response",
+                "summary": "intent=opt_out hazard=None availability=unknown contradiction=False ambiguous=False",
+                "at": "2026-12-29T09:42:51.825891+00:00"
+              },
+              {
+                "node": "validate_intent",
+                "summary": "opt-out request validated (no appointment change)",
+                "at": "2026-12-29T09:42:51.829414+00:00"
+              },
+              {
+                "node": "detail_agent",
+                "summary": "collected=[] needs_clarification=False",
+                "at": "2026-12-29T09:42:51.834386+00:00"
+              },
+              {
+                "node": "validate_details",
+                "summary": "validated intent=opt_out availability_confirmed=False needs_clarification=False",
+                "at": "2026-12-29T09:42:51.835477+00:00"
+              },
+              {
+                "node": "decision_agent",
+                "summary": "action=record_opt_out reason=Customer asked for no more automated calls; appointment state stays unchanged",
+                "at": "2026-12-29T09:42:51.837896+00:00"
+              },
+              {
+                "node": "scheduling_transaction",
+                "summary": "action=record_opt_out status=opted_out",
+                "at": "2026-12-29T09:42:51.940305+00:00"
+              },
+              {
+                "node": "notification_event",
+                "summary": "outbox events committed with status=opted_out",
+                "at": "2026-12-29T09:42:51.948980+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=opted_out reply_chars=209",
+                "at": "2026-12-29T09:42:51.957453+00:00"
+              }
+            ],
+            "reason": "Customer requested no more calls; opt-out recorded; appointment state unchanged",
+            "duration_ms": 171.9
+          },
+          {
+            "run_id": "fc74d2e68775449da98d51ce61b0a0a2",
+            "nodes": [
+              {
+                "node": "load_context",
+                "summary": "Loaded RF-C2B9FF92 status=pending_confirmation slot=2026-12-31 16:00-17:00",
+                "at": "2026-12-29T09:42:51.749437+00:00"
+              },
+              {
+                "node": "calling_agent",
+                "summary": "Greeting delivered in en",
+                "at": "2026-12-29T09:42:51.755991+00:00"
+              },
+              {
+                "node": "final_response",
+                "summary": "status=call_started reply_chars=196",
+                "at": "2026-12-29T09:42:51.760046+00:00"
+              }
+            ],
+            "reason": "Calling Agent presented the deterministic keypad menu",
+            "duration_ms": 28.5
+          }
+        ],
+        "attempts": [
+          {
+            "id": "25f3052f-86df-4e32-a9ff-c3ed18547795",
+            "attempt_number": 1,
+            "status": "completed",
+            "outcome": "opted_out"
+          }
+        ],
+        "attempt_status": "completed",
+        "attempt_outcome": "opted_out",
+        "call_responses": 1,
+        "handoffs": [],
+        "assignment_count": 0,
+        "do_not_call": true,
+        "outbox_event_types": [
+          "CONFIRMATION_CALL_REQUESTED"
+        ],
+        "opt_out_recorded": true,
+        "appointment_state_preserved": true,
+        "no_further_automated_call": true
+      }
+    },
+    "duration_ms": 895.6
+  }
+]

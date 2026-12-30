@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf-8><style>
+    body{margin:38px 90px;background:#f2f6fc;color:#101c34;font:24px sans-serif}
+    b{color:#204fc8;font-size:19px;letter-spacing:2px}
+    h1{margin:18px 0 34px;font-size:46px}
+    pre{padding:26px 32px;background:white;border-radius:14px;font:21px/1.33 monospace;white-space:pre-wrap}
+    pre:first-of-type{background:#101c34;color:#edf4ff}
+    </style><b>REPAIRFLOW AI &nbsp; / &nbsp; LOCAL DEMO DATA</b><h1>PostgreSQL   /   Tomorrow’s schedule</h1><pre>SELECT t.display_name,
+       json_agg(a.reference ORDER BY a.slot_start) AS visits
+FROM appointments a JOIN technicians t ON a.technician_id = t.id
+WHERE (a.slot_start AT TIME ZONE &#x27;Asia/Kolkata&#x27;)::date =
+      (now() AT TIME ZONE &#x27;Asia/Kolkata&#x27;)::date + 1
+  AND a.status &lt;&gt; &#x27;cancelled&#x27;
+GROUP BY t.id, t.display_name ORDER BY t.display_name</pre>Visits grouped by technician<pre>Anjali Sharma        RF-1018   RF-1019   RF-1020
+Ravi Kumar           RF-1011   RF-1012   RF-1013   RF-1014
+Suresh Patel         RF-1015   RF-1016   RF-1017
+
+appointments (id, reference, repair_request_id, customer_id, technician_id, slot_start, slot_end, status, job_status, availability_status, notes, created_at, updated_at, confirmed_at, acknowledged_at, completed_at, cancel_reason, time_range)</pre>
